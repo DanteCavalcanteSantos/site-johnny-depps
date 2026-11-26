@@ -1,6 +1,6 @@
 # Inventário das fotos de `img/`
 
-100 fotos originais, sem alteração. Cada linha aponta o item do catálogo que usa a foto.
+244 fotos originais (3 repetidas não publicadas), sem alteração. Cada linha aponta o item do catálogo que usa a foto.
 
 | arquivo_original | marca | nome | tipo | gênero | categoria | observação |
 |---|---|---|---|---|---|---|
@@ -114,3 +114,137 @@
 | WhatsApp Image 2026-11-26 at 12.22.34.jpeg | Armaf | Club de Nuit Intense Man — Kit | produto | masculino | kits | capa · kit com perfume, miniatura, gel e body spray |
 | WhatsApp Image 2026-11-26 at 12.23.54.jpeg | Victoria's Secret | Pomegranate & Lotus — Kit corporal | produto | feminino | corpo | capa |
 | WhatsApp Image 2026-11-26 at 12.46.21.jpeg | Afnan | 9 PM Night Out | perfume | unissex | unissex | capa · confirmar gênero e notas |
+| WhatsApp Image 2026-11-26 at 16.32.01.jpeg | Lattafa | Asad Zanzibar | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.32.19.jpeg | Lattafa | Asad Zanzibar | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.33.39.jpeg | Lattafa | Mohra Silky Rose | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.33.58.jpeg | Lattafa | Mohra Silky Rose | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.35.14.jpeg | Carolina Herrera | Good Girl | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.35.32.jpeg | Carolina Herrera | Good Girl | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.36.49.jpeg | Jean Paul Gaultier | Le Male Le Parfum | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.37.04.jpeg | Jean Paul Gaultier | Le Male Le Parfum | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.37.49.jpeg | Jean Paul Gaultier | Le Male | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.38.09.jpeg | Jean Paul Gaultier | Le Male | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.39.36.jpeg | Rabanne | 1 Million | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.40.05.jpeg | Rabanne | 1 Million | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.41.02.jpeg | Carolina Herrera | 212 VIP Black | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.41.35.jpeg | Carolina Herrera | 212 VIP Black | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.42.07.jpeg | Carolina Herrera | 212 VIP Men | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.42.25.jpeg | Carolina Herrera | 212 VIP Men | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.43.56.jpeg | Rabanne | Million Gold | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.44.25.jpeg | Rabanne | Million Gold | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.46.00.jpeg | Lattafa | Fakhar Black | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.46.17.jpeg | Lattafa | Fakhar Black | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.48.59.jpeg | Maison Asrar | Vanilla Voyage | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.49.18.jpeg | Maison Asrar | Vanilla Voyage | perfume | unissex | unissex | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.49.58.jpeg | Bidaya Parfums | Aisha Princess | perfume | feminino | feminino | capa |
+| WhatsApp Image 2026-11-26 at 16.50.14.jpeg | Bidaya Parfums | Aisha Princess | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 16.59.25.jpeg | Lattafa | Fahad | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 16.59.41.jpeg | Lattafa | Fahad | perfume | unissex | unissex | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.00.42.jpeg | Lattafa | Khamrah Waha | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 17.01.05.jpeg | Lattafa | Khamrah Waha | perfume | unissex | unissex | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.01.18.jpeg | Lattafa | Khamrah Waha | perfume | unissex | unissex | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.11.58.jpeg | Armaf | Club de Nuit Élite | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 17.12.09.jpeg | Armaf | Club de Nuit Élite | perfume | unissex | unissex | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.13.45.jpeg | Jacques Bogart | Silver Scent Intense | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 17.17.58.jpeg | Victoria's Secret | Bare Vanilla — Mist + Loção | produto | feminino | corpo | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.18.21.jpeg | Victoria's Secret | Velvet Petals | produto | feminino | corpo | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.18.50.jpeg | Victoria's Secret | Velvet Petals | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.19.41.jpeg | Victoria's Secret | Aqua Kiss | produto | feminino | corpo | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.20.02.jpeg | Victoria's Secret | Aqua Kiss | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.20.26.jpeg | Victoria's Secret | Amber Romance | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.20.50.jpeg | Victoria's Secret | Amber Romance | produto | feminino | corpo | foto 4 |
+| WhatsApp Image 2026-11-26 at 17.21.18.jpeg | Victoria's Secret | Bare Vanilla — Mist + Loção | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.21.38.jpeg | Victoria's Secret | Midnight Bloom | produto | feminino | corpo | capa |
+| WhatsApp Image 2026-11-26 at 17.21.56.jpeg | Victoria's Secret | Midnight Bloom | produto | feminino | corpo | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.22.23.jpeg | Victoria's Secret | Midnight Bloom | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.22.56.jpeg | Victoria's Secret | Midnight Bloom | produto | feminino | corpo | foto 4 |
+| WhatsApp Image 2026-11-26 at 17.23.32.jpeg | Victoria's Secret | Pure Seduction | produto | feminino | corpo | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.23.50.jpeg | Victoria's Secret | Pure Seduction | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.24.38.jpeg | Victoria's Secret | Love Spell | produto | feminino | corpo | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.25.19.jpeg | Victoria's Secret | Bare Vanilla — Mist + Loção | produto | feminino | corpo | foto 4 |
+| WhatsApp Image 2026-11-26 at 17.26.32.jpeg | Victoria's Secret | Strawberries & Champagne — Mist + Loção | produto | feminino | corpo | capa |
+| WhatsApp Image 2026-11-26 at 17.27.39.jpeg | Victoria's Secret | Strawberries & Champagne — Mist + Loção | produto | feminino | corpo | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.28.02.jpeg | Victoria's Secret | Strawberries & Champagne — Mist + Loção | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.28.30.jpeg | Victoria's Secret | Linha Shimmer — Mists e Loções | produto | feminino | corpo | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.28.41.jpeg | Victoria's Secret | Linha Shimmer — Mists e Loções | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.29.00.jpeg | Victoria's Secret | Linha Shimmer — Mists e Loções | produto | feminino | corpo | foto 4 |
+| WhatsApp Image 2026-11-26 at 17.30.48.jpeg | Victoria's Secret | Love Spell | produto | feminino | corpo | foto 3 |
+| WhatsApp Image 2026-11-26 at 17.31.40.jpeg | Victoria's Secret | Bare Vanilla — Mist + Loção | produto | feminino | corpo | foto 5 |
+| WhatsApp Image 2026-11-26 at 17.32.14.jpeg | Victoria's Secret | Linha Shimmer — Mists e Loções | produto | feminino | corpo | foto 5 |
+| WhatsApp Image 2026-11-26 at 17.32.57.jpeg | Victoria's Secret | Linha Shimmer — Mists e Loções | produto | feminino | corpo | foto 6 |
+| WhatsApp Image 2026-11-26 at 17.34.12.jpeg | Victoria's Secret | Amber Romance | produto | feminino | corpo | foto 5 |
+| WhatsApp Image 2026-11-26 at 17.35.44.jpeg | Victoria's Secret | Amber Romance | produto | feminino | corpo | foto 6 |
+| WhatsApp Image 2026-11-26 at 17.36.02.jpeg | Victoria's Secret | Amber Romance | produto | feminino | corpo | foto 7 |
+| WhatsApp Image 2026-11-26 at 17.36.48.jpeg | Victoria's Secret | Linha Shimmer — Mists e Loções | produto | feminino | corpo | foto 7 |
+| WhatsApp Image 2026-11-26 at 17.37.17.jpeg | Victoria's Secret | Linha Shimmer — Mists e Loções | produto | feminino | corpo | foto 8 |
+| WhatsApp Image 2026-11-26 at 17.38.18.jpeg | Victoria's Secret | Pure Seduction | produto | feminino | corpo | foto 4 |
+| WhatsApp Image 2026-11-26 at 17.38.38.jpeg | Victoria's Secret | Pure Seduction | produto | feminino | corpo | foto 5 |
+| WhatsApp Image 2026-11-26 at 17.39.19.jpeg | Victoria's Secret | Pure Seduction | produto | feminino | corpo | foto 6 |
+| WhatsApp Image 2026-11-26 at 17.40.18.jpeg | Victoria's Secret | Strawberries & Champagne — Mist + Loção | produto | feminino | corpo | foto 4 |
+| WhatsApp Image 2026-11-26 at 17.40.31.jpeg | Victoria's Secret | Strawberries & Champagne — Mist + Loção | produto | feminino | corpo | foto 5 |
+| WhatsApp Image 2026-11-26 at 17.40.44.jpeg | Victoria's Secret | Strawberries & Champagne — Mist + Loção | produto | feminino | corpo | foto 6 |
+| WhatsApp Image 2026-11-26 at 17.41.57.jpeg | Victoria's Secret | Bare Vanilla — Mist + Loção | produto | feminino | corpo | foto 6 |
+| WhatsApp Image 2026-11-26 at 17.42.15.jpeg | Victoria's Secret | Bare Vanilla — Mist + Loção | produto | feminino | corpo | foto 7 |
+| WhatsApp Image 2026-11-26 at 17.43.09.jpeg | SKIN1004 | Madagascar Centella Light Cleansing Oil | produto | unissex | skincare | capa |
+| WhatsApp Image 2026-11-26 at 17.43.28.jpeg | SKIN1004 | Madagascar Centella Light Cleansing Oil | produto | unissex | skincare | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.45.23.jpeg | Celimax | Pore + Dark Spot Brightening Cream | produto | unissex | skincare | capa |
+| WhatsApp Image 2026-11-26 at 17.46.04.jpeg | Celimax | Pore + Dark Spot Brightening Cream | produto | unissex | skincare | foto 2 |
+| WhatsApp Image 2026-11-26 at 17.46.22.jpeg | Celimax | Pore + Dark Spot Brightening Cream | produto | unissex | skincare | foto 3 |
+| WhatsApp Image 2026-11-26 at 18.59.22.jpeg | Brand Collection | Nº 445 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 18.59.29.jpeg | Brand Collection | Nº 159 | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 18.59.37.jpeg | Brand Collection | Nº 477 — Borboleta | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 18.59.49.jpeg | Brand Collection | Nº 396 | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.00.00.jpeg | Brand Collection | Nº 391 — Born In Roma | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.00.52.jpeg | Brand Collection | Nº 087 — Olympic | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.01.02.jpeg | Brand Collection | Nº 185 — This My Way | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.01.26.jpeg | Brand Collection | Nº 367 | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.01.31.jpeg | Brand Collection | Nº 365 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.01.32.jpeg | Brand Collection | Nº 428 — Famos Intense | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.01.55.jpeg | Brand Collection | Nº 093 | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.02.06.jpeg | Brand Collection | Nº 402 | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.02.12.jpeg | Brand Collection | Nº 097 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.02.23.jpeg | Brand Collection | Nº 445 | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.02.29.jpeg | Brand Collection | Nº 105 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.02.36.jpeg | Brand Collection | Nº 477 — Borboleta | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.02.43.jpeg | Brand Collection | Nº 126 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.02.50.jpeg | Brand Collection | Nº 125 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.03.09.jpeg | Brand Collection | Nº 438 — Gossip Absolu | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.03.20.jpeg | Brand Collection | Nº 136 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.03.29.jpeg | Brand Collection | Nº 468 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.03.35.jpeg | Brand Collection | Nº 238 | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.03.43.jpeg | Brand Collection | Nº 012 | perfume | feminino | feminino | capa |
+| WhatsApp Image 2026-11-26 at 19.03.51.jpeg | Brand Collection | Nº 012 | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.04.00.jpeg | Brand Collection | Nº 007 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.04.06.jpeg | Brand Collection | Nº 034 | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.06.24.jpeg | Lattafa | Asad Zanzibar | perfume | masculino | masculino | repetida, não publicada |
+| WhatsApp Image 2026-11-26 at 19.06.33.jpeg | Lattafa | Asad | perfume | masculino | masculino | capa |
+| WhatsApp Image 2026-11-26 at 19.06.56.jpeg | Maison Alhambra | Pink Eclipse | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.07.30.jpeg | Maison Alhambra | Salvo | perfume | masculino | masculino | repetida, não publicada |
+| WhatsApp Image 2026-11-26 at 19.08.14.jpeg | Lattafa | Yara | perfume | feminino | feminino | repetida, não publicada |
+| WhatsApp Image 2026-11-26 at 19.11.21.jpeg | Lattafa | Yara Elixir | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.11.45.jpeg | Lattafa | Yara Elixir | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.12.59.jpeg | Lattafa | Yara Candy | perfume | feminino | feminino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.13.25.jpeg | Lattafa | Yara Candy | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.14.58.jpeg | Lattafa | Yara Tous | perfume | feminino | feminino | capa |
+| WhatsApp Image 2026-11-26 at 19.15.26.jpeg | Lattafa | Yara Tous | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.17.08.jpeg | Lattafa | Petra | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.18.05.jpeg | Lattafa | Petra Viola | perfume | feminino | feminino | capa |
+| WhatsApp Image 2026-11-26 at 19.18.28.jpeg | Lattafa | Petra Viola | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.18.58.jpeg | Lattafa | Petra Viola | perfume | feminino | feminino | foto 3 |
+| WhatsApp Image 2026-11-26 at 19.19.55.jpeg | Lattafa | Yara Tous | perfume | feminino | feminino | foto 3 |
+| WhatsApp Image 2026-11-26 at 19.21.38.jpeg | Maison Alhambra | Salvo | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.23.38.jpeg | Lattafa | Asad | perfume | masculino | masculino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.24.14.jpeg | Lattafa | Asad | perfume | masculino | masculino | foto 3 |
+| WhatsApp Image 2026-11-26 at 19.25.31.jpeg | Lattafa | Asad Zanzibar | perfume | masculino | masculino | foto 3 |
+| WhatsApp Image 2026-11-26 at 19.25.53.jpeg | Lattafa | Asad Zanzibar | perfume | masculino | masculino | foto 4 |
+| WhatsApp Image 2026-11-26 at 19.26.17.jpeg | Lattafa | Asad Zanzibar | perfume | masculino | masculino | foto 5 |
+| WhatsApp Image 2026-11-26 at 19.26.36.jpeg | Lattafa | Asad Zanzibar | perfume | masculino | masculino | foto 6 |
+| WhatsApp Image 2026-11-26 at 19.27.17.jpeg | Al Wataniah | Ameerati | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.27.43.jpeg | Al Wataniah | Ameerati | perfume | unissex | unissex | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.28.31.jpeg | Maison Alhambra | Delilah | perfume | feminino | feminino | capa |
+| WhatsApp Image 2026-11-26 at 19.28.50.jpeg | Maison Alhambra | Delilah | perfume | feminino | feminino | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.56.21.jpeg | Al Wataniah | Attar Al Wesal Gold | perfume | unissex | unissex | capa · revisar |
+| WhatsApp Image 2026-11-26 at 19.56.31.jpeg | Al Wataniah | Attar Al Wesal Gold | perfume | unissex | unissex | foto 2 |
+| WhatsApp Image 2026-11-26 at 19.56.45.jpeg | Al Wataniah | Attar Al Wesal Gold | perfume | unissex | unissex | foto 3 |
+| WhatsApp Image 2026-11-26 at 19.58.20.jpeg | Issey Miyake | L'Eau d'Issey Pour Homme | perfume | masculino | masculino | capa · revisar |
+| WhatsApp Image 2026-11-26 at 20.00.37.jpeg | Armaf | Odyssey Spectra — Rainbow Edition | produto | unissex | corpo | capa · revisar |

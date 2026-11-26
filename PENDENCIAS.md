@@ -89,3 +89,37 @@ Três fotos salvas à mão em `img/` entraram no catálogo:
 - **Club de Nuit Intense Man — Kit (Armaf), masculino:** kit com perfume de 105 ml, miniatura, gel e body spray. Sem `revisar`, pois o conteúdo está escrito na caixa.
 - **Pomegranate & Lotus — Kit corporal (Victoria's Secret), feminino, categoria corpo:** creme de banho, esfoliante, loção e névoa.
 - **9 PM Night Out (Afnan), publicado como unissex (26/11), marcado para revisar:** confirmar o gênero e as notas com a marca.
+
+## 9. Terceira leva de fotos (26/11/2026)
+
+76 fotos novas entraram: 21 produtos novos e 37 fotos extras para itens que já existiam (Bare Vanilla,
+Amber Romance, Pure Seduction, Velvet Petals, Aqua Kiss, Love Spell e Linha Shimmer). O catálogo
+ficou com 98 produtos e 186 fotos. O site ganhou o filtro **Perfumes**, e os grupos passaram a se
+chamar "Perfumes masculinos", "Perfumes femininos", "Perfumes unissex" e "Corpo · body splash e loções".
+
+Marcados com `"revisar": true` (confirmar volume e notas):
+
+- **Masculinos:** Asad Zanzibar, Le Male Le Parfum, Le Male, 1 Million, 212 VIP Black, 212 VIP Men,
+  Million Gold, Fakhar Black, Silver Scent Intense.
+- **Femininos:** Mohra Silky Rose, Good Girl.
+- **Gênero incerto, publicados como unissex:** Vanilla Voyage (Maison Asrar), Fahad (Lattafa),
+  Club de Nuit Élite (Armaf). Khamrah Waha também está como unissex.
+- **Foto de terceiros:** a arte do Aisha Princess (Bidaya) traz a marca "Bárbara Barbosa Importados"
+  e cita outro perfume como inspiração. O texto do site não repete isso.
+- A foto `WhatsApp Image 2026-11-26 at 17.18.50.jpeg` (close de frasco rosa da Victoria's Secret, sem
+  nome visível) foi colocada em **Velvet Petals** pela cor. Confirmar.
+
+## 10. Quarta leva de fotos e paginação (26/11/2026)
+
+58 fotos novas. 55 entraram: 35 produtos novos e 5 fotos extras (Asad Zanzibar e Salvo). Três eram
+cópia de fotos já publicadas (Asad Zanzibar, Salvo e Yara) e não foram repetidas. O catálogo ficou
+com 133 produtos e 241 fotos. O catálogo agora é dividido em páginas de 24 produtos, com cabeçalho e
+rodapé em todas, e cada card mostra quantas fotos o produto tem.
+
+- **Brand Collection (23 perfumes de 25 ml):** cadastrados pelo número da caixa (Nº 445, Nº 159...) e,
+  quando a caixa traz, pelo nome (Borboleta, Olympic, This My Way...). Só o Nº 012 tem notas. Gênero
+  pela aparência do frasco; Nº 159, 396, 367, 093, 402 e 238 ficaram unissex. Confirmar todos.
+- **Revisar:** Pink Eclipse, Yara Elixir (a arte diz Elixir, mas o frasco é igual ao da Yara), Yara Candy,
+  Petra, Ameerati, Attar Al Wesal Gold, L'Eau d'Issey Pour Homme e Odyssey Spectra (body spray, em Corpo).
+- **Asad Zanzibar** ganhou notas a partir da arte e saiu da lista de revisão.
+- A arte do Nº 136 diz "136 - Scandal"; o site usa só o número.
