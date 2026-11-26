@@ -1,0 +1,161 @@
+/* =====================================================================
+   Tokens — extraídos do design system NOIR
+   (noir-luxury-fragrance-design-system/design-system.html + noir-base.css)
+   Valores sem comentário vêm direto do DS. Os marcados com
+   "não definido no DS — proposto" foram criados no mesmo espírito.
+   ===================================================================== */
+
+/* ---------- Fontes (Cinzel 400/500 · Jost 300/400, servidas localmente) ---------- */
+@font-face { font-family: 'Cinzel'; font-style: normal; font-weight: 400 500; font-display: swap;
+  src: url('../assets/fonts/cinzel-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Cinzel'; font-style: normal; font-weight: 400 500; font-display: swap;
+  src: url('../assets/fonts/cinzel-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Jost'; font-style: normal; font-weight: 300 400; font-display: swap;
+  src: url('../assets/fonts/jost-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Jost'; font-style: normal; font-weight: 300 400; font-display: swap;
+  src: url('../assets/fonts/jost-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root {
+  /* ---------- Cores · marca e acento ---------- */
+  --color-gold: #e8b25a;                    /* rules, sublinhado, hover, foco */
+  --color-gold-deep: #c98a3a;               /* início do gold fill */
+  --color-gold-fill: linear-gradient(90deg, #c98a3a, #e8b25a);
+  --color-gold-outline: rgba(232, 178, 90, .8);
+  --color-ember: #f0873a;                   /* acento EMBER — usado nos Femininos */
+  --color-veil: #b9a2d8;                    /* acento VEIL — usado no Unissex */
+
+  /* ---------- Superfícies ---------- */
+  --color-bg: #040302;                      /* página */
+  --color-room: #060504;                    /* collection room 01 */
+  --color-room-ember: #0a0604;
+  --color-room-veil: #070609;
+  --color-paper: #0b0a09;                   /* folio paper */
+  --color-plate: #050403;                   /* plate / footer */
+  --color-film: #0c0a08;                    /* film plate */
+  --color-board: #020101;
+
+  /* ---------- Texto ---------- */
+  --color-text: #ede3d1;                    /* bone — títulos, links, ícones */
+  --color-text-2: #cfc4b0;                  /* sand — corpo, labels */
+  --color-muted: #a8916a;                   /* muted gold — eyebrows, numerais */
+  --color-idle: rgba(237, 227, 209, .42);
+  --color-idle-outline: rgba(237, 227, 209, .32);
+  --color-ink-on-gold: #0a0806;
+
+  /* ---------- Bordas ---------- */
+  --border-glass: rgba(237, 227, 209, .12);
+  --border-divider: rgba(237, 227, 209, .1);
+  --border-control: rgba(237, 227, 209, .16);
+  --border-link: rgba(237, 227, 209, .25);
+  --border-gold: rgba(232, 178, 90, .55);
+  --border-edge: rgba(232, 178, 90, .42);
+  --border-edge-ember: rgba(240, 150, 70, .72);
+  --border-edge-veil: rgba(192, 182, 218, .40);
+  --border-hairline: rgba(237, 227, 209, .08);
+  --border-bracket: rgba(232, 178, 90, .4);
+
+  /* ---------- Overlays ---------- */
+  --overlay-vignette: radial-gradient(ellipse 80% 70% at 50% 45%, rgba(4,3,2,0) 55%, rgba(4,3,2,.75) 100%);
+  --overlay-scrim: rgba(2, 2, 1, .58);
+  --overlay-header: linear-gradient(180deg, rgba(237,227,209,.07), rgba(237,227,209,.02));
+  --overlay-plate-shade: linear-gradient(180deg, rgba(5,4,3,.42), rgba(5,4,3,0) 30%, rgba(5,4,3,0) 70%, rgba(5,4,3,.62));
+  --overlay-drawer: linear-gradient(180deg, rgba(16,13,11,.97), rgba(7,6,5,.98));
+  --overlay-glow: radial-gradient(closest-side, rgba(196,158,104,.11), rgba(196,158,104,0));
+  --sheen: rgba(255, 226, 180, .07);
+
+  /* ---------- Estados ---------- */
+  --color-whatsapp: #25D366;                /* não definido no DS — cor oficial exigida nas instruções */
+  --color-whatsapp-ink: #ffffff;            /* não definido no DS — proposto */
+
+  /* ---------- Tipografia ---------- */
+  --font-title: 'Cinzel', 'Times New Roman', serif;
+  --font-body: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+
+  --fs-display: clamp(40px, 11vw, 132px);   /* Display 1 · hero (escala mobile proposta) */
+  --fs-h1: clamp(34px, 8vw, 96px);          /* Heading 1 · section display */
+  --fs-h2: clamp(24px, 4.6vw, 44px);        /* Heading 2 · section lead */
+  --fs-lead: clamp(20px, 2.6vw, 30px);      /* Lead · statement */
+  --fs-h3: clamp(16px, 1.7vw, 22px);        /* Heading 3 · titles */
+  --fs-wordmark: 19vw;                      /* Display 5 · footer wordmark (29vw no DS, para 4 letras; "JOHNNY" tem 6 — proposto) */
+  --fs-logo: 15px;                          /* Logo · wordmark (19px no DS; reduzido p/ caber no mobile — proposto) */
+  --fs-body: 16px;                          /* Body (15px no DS; 16px p/ evitar zoom no iOS) */
+  --fs-small: 14px;                         /* Body small (13px no DS — proposto p/ leitura no celular) */
+  --fs-label: 12px;                         /* Label · navigation / action */
+  --fs-eyebrow: 11px;                       /* Eyebrow (10px no DS — proposto p/ legibilidade) */
+  --fs-micro: 10px;                         /* Meta · micro */
+
+  --lh-display: .94;
+  --lh-title: 1.05;
+  --lh-lead: 1.3;
+  --lh-body: 1.75;
+  --lh-small: 1.7;
+
+  --track-display: .01em;
+  --track-title: .04em;
+  --track-h3: .12em;
+  --track-logo: .42em;
+  --track-logo-hover: .52em;
+  --track-body: .04em;
+  --track-label: .28em;
+  --track-action: .32em;
+  --track-action-hover: .38em;
+  --track-eyebrow: .4em;
+  --track-micro: .42em;
+  --track-index: .3em;
+
+  /* ---------- Espaçamento ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 72px;
+  --space-8: clamp(72px, 12vh, 140px);      /* padding de seção (footer do DS) */
+  --gutter: clamp(20px, 4vw, 64px);         /* margem lateral do DS */
+  --container: 1200px;                      /* não definido no DS — exigido nas instruções */
+
+  /* ---------- Raios ---------- */
+  --radius-none: 0;                         /* cards, botões e plates do DS são retos */
+  --radius-header: 10px;                    /* header glass */
+  --radius-pill: 999px;                     /* não definido no DS — proposto p/ chips e balão */
+
+  /* ---------- Sombras ---------- */
+  --shadow-header: inset 0 1px 0 rgba(255,244,222,.08), 0 20px 50px -30px rgba(0,0,0,.8);
+  --shadow-paper: inset 0 0 0 1px rgba(237,227,209,.04), inset 0 0 60px rgba(0,0,0,.55);
+  --shadow-board: 0 40px 70px -24px rgba(0,0,0,.95);
+  --shadow-float: 0 10px 30px -8px rgba(0,0,0,.7); /* não definido no DS — proposto */
+
+  /* ---------- Efeitos ---------- */
+  --blur-header: blur(22px) saturate(150%);
+  --blur-drawer: blur(10px) saturate(115%);
+
+  /* ---------- Movimento ---------- */
+  --ease-expo: cubic-bezier(.16, 1, .3, 1);       /* expo.out */
+  --ease-wipe: cubic-bezier(.7, 0, .2, 1);        /* checkout wipe */
+  --ease-drawer: cubic-bezier(.165, .84, .44, 1); /* power4.out aprox. */
+  --dur-fast: .25s;
+  --dur-mid: .7s;
+  --dur-slow: 1.15s;
+  --dur-reveal: 1.6s;
+
+  /* ---------- Componentes ---------- */
+  --header-h: 56px;
+  --header-top: clamp(10px, 1.6vw, 22px);
+  --tap: 44px;                              /* área mínima de toque */
+  --fab: 56px;                              /* balão WhatsApp */
+  --bracket: 14px;                          /* corner bracket do film frame */
+  --rule-w: 40px;                           /* gold rule */
+  --modal-max: 720px;
+  --z-header: 30;
+  --z-filters: 25;
+  --z-fab: 50;
+  --z-modal: 60;
+}

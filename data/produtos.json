@@ -1,0 +1,2415 @@
+[
+  {
+    "id": "lattafa-asad-bourbon",
+    "nome": "Asad Bourbon",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "volume": "100 ml",
+    "descricao": "Versão mais quente e adocicada da linha Asad. Abre com pimenta rosa e lavanda, passa por cacau e noz-moscada e assenta num fundo de baunilha e âmbar com madeiras. Perfil oriental amadeirado, encorpado e marcante.",
+    "familia_olfativa": "Oriental amadeirado âmbar",
+    "notas": {
+      "topo": [
+        "pimenta rosa",
+        "lavanda",
+        "ameixa"
+      ],
+      "coracao": [
+        "cacau",
+        "noz-moscada",
+        "íris"
+      ],
+      "fundo": [
+        "baunilha",
+        "âmbar",
+        "patchouli"
+      ]
+    },
+    "ocasiao": [
+      "noite",
+      "inverno",
+      "encontro"
+    ],
+    "destaque": true,
+    "revisar": false,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/lattafa-asad-bourbon-01.webp",
+        "thumb": "assets/produtos/masculino/lattafa-asad-bourbon-01-thumb.webp",
+        "w": 800,
+        "h": 796,
+        "tw": 400,
+        "th": 398
+      },
+      {
+        "src": "assets/produtos/masculino/lattafa-asad-bourbon-02.webp",
+        "thumb": "assets/produtos/masculino/lattafa-asad-bourbon-02-thumb.webp",
+        "w": 800,
+        "h": 792,
+        "tw": 400,
+        "th": 396
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-asad-elixir",
+    "nome": "Asad Elixir",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "A leitura mais intensa do Asad: especiarias quentes na saída, tabaco e baunilha no coração e um fundo resinoso de olíbano e âmbar. Fragrância densa, pensada para noites e clima frio.",
+    "familia_olfativa": "Oriental especiado",
+    "notas": {
+      "topo": [
+        "pimenta rosa",
+        "açafrão",
+        "toranja"
+      ],
+      "coracao": [
+        "tabaco",
+        "baunilha",
+        "cedro"
+      ],
+      "fundo": [
+        "âmbar",
+        "olíbano",
+        "patchouli"
+      ]
+    },
+    "ocasiao": [
+      "noite",
+      "inverno"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/lattafa-asad-elixir-01.webp",
+        "thumb": "assets/produtos/masculino/lattafa-asad-elixir-01-thumb.webp",
+        "w": 800,
+        "h": 678,
+        "tw": 400,
+        "th": 339
+      },
+      {
+        "src": "assets/produtos/masculino/lattafa-asad-elixir-02.webp",
+        "thumb": "assets/produtos/masculino/lattafa-asad-elixir-02-thumb.webp",
+        "w": 800,
+        "h": 633,
+        "tw": 400,
+        "th": 316
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "dior-sauvage",
+    "nome": "Sauvage",
+    "marca": "Dior",
+    "tipo": "perfume",
+    "subtipo": "Eau de Toilette",
+    "genero": "masculino",
+    "descricao": "Um dos masculinos mais conhecidos do mundo. Frescor apimentado da bergamota com a assinatura de ambroxan no fundo, que dá rastro e versatilidade para o dia a dia.",
+    "familia_olfativa": "Aromático fougère",
+    "notas": {
+      "topo": [
+        "bergamota",
+        "pimenta"
+      ],
+      "coracao": [
+        "pimenta de Sichuan",
+        "lavanda",
+        "gerânio"
+      ],
+      "fundo": [
+        "ambroxan",
+        "cedro",
+        "labdanum"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "trabalho",
+      "noite"
+    ],
+    "destaque": true,
+    "revisar": false,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/dior-sauvage-01.webp",
+        "thumb": "assets/produtos/masculino/dior-sauvage-01-thumb.webp",
+        "w": 800,
+        "h": 796,
+        "tw": 400,
+        "th": 398
+      },
+      {
+        "src": "assets/produtos/masculino/dior-sauvage-02.webp",
+        "thumb": "assets/produtos/masculino/dior-sauvage-02-thumb.webp",
+        "w": 800,
+        "h": 759,
+        "tw": 400,
+        "th": 379
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "armaf-club-de-nuit-intense-man",
+    "nome": "Club de Nuit Intense Man",
+    "marca": "Armaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Clássico da Armaf, conhecido pela abertura cítrica e frutada com abacaxi e pelo fundo amadeirado defumado de bétula. Masculino de presença, bom para ocasiões especiais.",
+    "familia_olfativa": "Chipre frutado",
+    "notas": {
+      "topo": [
+        "limão",
+        "abacaxi",
+        "bergamota"
+      ],
+      "coracao": [
+        "bétula",
+        "jasmim",
+        "rosa"
+      ],
+      "fundo": [
+        "almíscar",
+        "âmbar cinza",
+        "baunilha"
+      ]
+    },
+    "ocasiao": [
+      "noite",
+      "encontro",
+      "trabalho"
+    ],
+    "destaque": true,
+    "revisar": false,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-intense-man-01.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-intense-man-01-thumb.webp",
+        "w": 800,
+        "h": 798,
+        "tw": 400,
+        "th": 399
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "armaf-club-de-nuit-iconic",
+    "nome": "Club de Nuit Iconic",
+    "marca": "Armaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "volume": "105 ml",
+    "descricao": "Frasco azul da linha Club de Nuit, com proposta fresca e versátil para o dia a dia. Perfil cítrico-aromático sobre base amadeirada.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-iconic-01.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-iconic-01-thumb.webp",
+        "w": 800,
+        "h": 748,
+        "tw": 400,
+        "th": 374
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-iconic-02.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-iconic-02-thumb.webp",
+        "w": 800,
+        "h": 869,
+        "tw": 400,
+        "th": 435
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "armaf-club-de-nuit-intenso-fuego",
+    "nome": "Club de Nuit Intenso Fuego",
+    "marca": "Armaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Lançamento da linha Club de Nuit em frasco vermelho. Composição frutada e quente: frutas cítricas e maracujá na saída, flores no coração e fundo de baunilha, âmbar e couro.",
+    "familia_olfativa": "Âmbar frutado",
+    "ocasiao": [
+      "noite",
+      "encontro"
+    ],
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-intenso-fuego-01.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-intenso-fuego-01-thumb.webp",
+        "w": 720,
+        "h": 539,
+        "tw": 400,
+        "th": 299
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-intenso-fuego-02.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-intenso-fuego-02-thumb.webp",
+        "w": 800,
+        "h": 815,
+        "tw": 400,
+        "th": 407
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-intenso-fuego-03.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-intenso-fuego-03-thumb.webp",
+        "w": 799,
+        "h": 1000,
+        "tw": 400,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "armaf-club-de-nuit-overdose",
+    "nome": "Club de Nuit Overdose",
+    "marca": "Armaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco preto com tampa vermelha, da linha Club de Nuit. Abertura frutada com abacaxi e bergamota sobre um fundo quente e adocicado.",
+    "ocasiao": [
+      "noite",
+      "encontro"
+    ],
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-overdose-01.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-overdose-01-thumb.webp",
+        "w": 800,
+        "h": 955,
+        "tw": 400,
+        "th": 477
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-overdose-02.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-overdose-02-thumb.webp",
+        "w": 800,
+        "h": 787,
+        "tw": 400,
+        "th": 394
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-overdose-03.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-overdose-03-thumb.webp",
+        "w": 800,
+        "h": 790,
+        "tw": 400,
+        "th": 395
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "armaf-club-de-nuit-bling",
+    "nome": "Club de Nuit Bling",
+    "marca": "Armaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Edição de frasco cravejado da linha Club de Nuit, com caixa holográfica. Pensado para quem gosta de frasco de presença.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-bling-01.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-bling-01-thumb.webp",
+        "w": 800,
+        "h": 799,
+        "tw": 400,
+        "th": 399
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-bling-02.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-bling-02-thumb.webp",
+        "w": 800,
+        "h": 726,
+        "tw": 400,
+        "th": 363
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-bling-03.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-bling-03-thumb.webp",
+        "w": 685,
+        "h": 1000,
+        "tw": 342,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "armaf-club-de-nuit-urban-man-elixir",
+    "nome": "Club de Nuit Urban Man Elixir",
+    "marca": "Armaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Versão Elixir do Urban Man, frasco preto fosco com caixa camuflada. Perfil aromático e moderno para uso diário e noite.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-urban-man-elixir-01.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-urban-man-elixir-01-thumb.webp",
+        "w": 720,
+        "h": 533,
+        "tw": 400,
+        "th": 296
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-urban-man-elixir-02.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-urban-man-elixir-02-thumb.webp",
+        "w": 800,
+        "h": 622,
+        "tw": 400,
+        "th": 311
+      },
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-urban-man-elixir-03.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-urban-man-elixir-03-thumb.webp",
+        "w": 800,
+        "h": 800,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "paco-rabanne-phantom",
+    "nome": "Phantom",
+    "marca": "Paco Rabanne",
+    "tipo": "perfume",
+    "subtipo": "Eau de Toilette",
+    "genero": "masculino",
+    "descricao": "Frasco em forma de robô cromado. Lavanda luminosa com limão na saída e baunilha cremosa no fundo — moderno, limpo e fácil de usar.",
+    "familia_olfativa": "Aromático",
+    "notas": {
+      "topo": [
+        "limão",
+        "lavanda"
+      ],
+      "coracao": [
+        "lavanda"
+      ],
+      "fundo": [
+        "baunilha",
+        "vetiver"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "trabalho"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/paco-rabanne-phantom-01.webp",
+        "thumb": "assets/produtos/masculino/paco-rabanne-phantom-01-thumb.webp",
+        "w": 800,
+        "h": 799,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "paco-rabanne-black-xs",
+    "nome": "Black XS",
+    "marca": "Paco Rabanne",
+    "tipo": "perfume",
+    "subtipo": "Eau de Toilette",
+    "genero": "masculino",
+    "volume": "100 ml",
+    "descricao": "Clássico masculino da Paco Rabanne, de frasco preto com degradê. Perfil amadeirado e adocicado, com rastro noturno.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/paco-rabanne-black-xs-01.webp",
+        "thumb": "assets/produtos/masculino/paco-rabanne-black-xs-01-thumb.webp",
+        "w": 800,
+        "h": 800,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "jean-paul-gaultier-le-male-elixir",
+    "nome": "Le Male Elixir",
+    "marca": "Jean Paul Gaultier",
+    "tipo": "perfume",
+    "subtipo": "Parfum",
+    "genero": "masculino",
+    "descricao": "Na lata dourada icônica da linha Le Male. Lavanda e menta encontram baunilha, mel e tabaco num perfil quente e envolvente.",
+    "familia_olfativa": "Âmbar fougère",
+    "ocasiao": [
+      "noite",
+      "inverno"
+    ],
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/jean-paul-gaultier-le-male-elixir-01.webp",
+        "thumb": "assets/produtos/masculino/jean-paul-gaultier-le-male-elixir-01-thumb.webp",
+        "w": 605,
+        "h": 1000,
+        "tw": 303,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "jacques-bogart-silver-scent",
+    "nome": "Silver Scent",
+    "marca": "Jacques Bogart",
+    "tipo": "perfume",
+    "subtipo": "Eau de Toilette",
+    "genero": "masculino",
+    "descricao": "Masculino tradicional da Jacques Bogart, de frasco preto e prata. Amadeirado-oriental com boa fixação, muito usado à noite.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/jacques-bogart-silver-scent-01.webp",
+        "thumb": "assets/produtos/masculino/jacques-bogart-silver-scent-01-thumb.webp",
+        "w": 800,
+        "h": 875,
+        "tw": 400,
+        "th": 438
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "ferrari-scuderia-black",
+    "nome": "Scuderia Ferrari Black",
+    "marca": "Ferrari",
+    "tipo": "perfume",
+    "subtipo": "Eau de Toilette",
+    "genero": "masculino",
+    "volume": "125 ml",
+    "descricao": "Linha oficial de perfumes Ferrari. Black é a versão mais escura e amadeirada da família Scuderia, de uso versátil.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/ferrari-scuderia-black-01.webp",
+        "thumb": "assets/produtos/masculino/ferrari-scuderia-black-01-thumb.webp",
+        "w": 800,
+        "h": 512,
+        "tw": 400,
+        "th": 256
+      },
+      {
+        "src": "assets/produtos/masculino/ferrari-scuderia-black-02.webp",
+        "thumb": "assets/produtos/masculino/ferrari-scuderia-black-02-thumb.webp",
+        "w": 800,
+        "h": 512,
+        "tw": 400,
+        "th": 256
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "afnan-supremacy-collectors-edition",
+    "nome": "Supremacy Collector's Edition",
+    "marca": "Afnan",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco branco salpicado de preto, edição de colecionador da linha Supremacy. Abertura frutada com abacaxi e maçã sobre fundo amadeirado e resinoso.",
+    "ocasiao": [
+      "dia",
+      "noite"
+    ],
+    "destaque": true,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/afnan-supremacy-collectors-edition-01.webp",
+        "thumb": "assets/produtos/masculino/afnan-supremacy-collectors-edition-01-thumb.webp",
+        "w": 800,
+        "h": 689,
+        "tw": 400,
+        "th": 345
+      },
+      {
+        "src": "assets/produtos/masculino/afnan-supremacy-collectors-edition-02.webp",
+        "thumb": "assets/produtos/masculino/afnan-supremacy-collectors-edition-02-thumb.webp",
+        "w": 800,
+        "h": 743,
+        "tw": 400,
+        "th": 372
+      },
+      {
+        "src": "assets/produtos/masculino/afnan-supremacy-collectors-edition-03.webp",
+        "thumb": "assets/produtos/masculino/afnan-supremacy-collectors-edition-03-thumb.webp",
+        "w": 800,
+        "h": 801,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "afnan-supremacy",
+    "nome": "Supremacy (frasco metálico)",
+    "marca": "Afnan",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Versão de frasco metálico da linha Supremacy, da Afnan. Confirmar a edição exata com o vendedor.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/afnan-supremacy-01.webp",
+        "thumb": "assets/produtos/masculino/afnan-supremacy-01-thumb.webp",
+        "w": 800,
+        "h": 792,
+        "tw": 400,
+        "th": 396
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "french-avenue-liquid-brun",
+    "nome": "Liquid Brun",
+    "marca": "French Avenue",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco marrom facetado da French Avenue. Perfil quente e gourmand, com especiarias, baunilha e notas amadeiradas.",
+    "ocasiao": [
+      "noite",
+      "inverno"
+    ],
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/french-avenue-liquid-brun-01.webp",
+        "thumb": "assets/produtos/masculino/french-avenue-liquid-brun-01-thumb.webp",
+        "w": 800,
+        "h": 705,
+        "tw": 400,
+        "th": 352
+      },
+      {
+        "src": "assets/produtos/masculino/french-avenue-liquid-brun-02.webp",
+        "thumb": "assets/produtos/masculino/french-avenue-liquid-brun-02-thumb.webp",
+        "w": 800,
+        "h": 621,
+        "tw": 400,
+        "th": 311
+      },
+      {
+        "src": "assets/produtos/masculino/french-avenue-liquid-brun-03.webp",
+        "thumb": "assets/produtos/masculino/french-avenue-liquid-brun-03-thumb.webp",
+        "w": 800,
+        "h": 800,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "al-wataniah-attar-al-wesal",
+    "nome": "Attar Al Wesal",
+    "marca": "Al Wataniah",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco preto com arabescos prateados. A própria embalagem destaca bergamota, sálvia esclareia e âmbar: um aromático fresco com fundo quente.",
+    "familia_olfativa": "Aromático âmbar",
+    "notas": {
+      "topo": [
+        "bergamota"
+      ],
+      "coracao": [
+        "sálvia esclareia"
+      ],
+      "fundo": [
+        "âmbar"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "trabalho"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/al-wataniah-attar-al-wesal-01.webp",
+        "thumb": "assets/produtos/masculino/al-wataniah-attar-al-wesal-01-thumb.webp",
+        "w": 800,
+        "h": 752,
+        "tw": 400,
+        "th": 376
+      },
+      {
+        "src": "assets/produtos/masculino/al-wataniah-attar-al-wesal-02.webp",
+        "thumb": "assets/produtos/masculino/al-wataniah-attar-al-wesal-02-thumb.webp",
+        "w": 720,
+        "h": 720,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "maison-alhambra-salvo",
+    "nome": "Salvo",
+    "marca": "Maison Alhambra",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco azul em degradê da Maison Alhambra. Proposta fresca e especiada, com lavanda e cítricos.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/maison-alhambra-salvo-01.webp",
+        "thumb": "assets/produtos/masculino/maison-alhambra-salvo-01-thumb.webp",
+        "w": 720,
+        "h": 952,
+        "tw": 378,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "maison-alhambra-no2-men",
+    "nome": "No.2 Men",
+    "marca": "Maison Alhambra",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco prateado cilíndrico. Perfil fresco-aromático, com cítricos e ervas, para o dia a dia.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/maison-alhambra-no2-men-01.webp",
+        "thumb": "assets/produtos/masculino/maison-alhambra-no2-men-01-thumb.webp",
+        "w": 720,
+        "h": 720,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "spectre-ghost",
+    "nome": "Spectre Ghost",
+    "marca": "",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco escuro esculpido com detalhe de projétil dourado. Confirmar marca e notas com o vendedor.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/spectre-ghost-01.webp",
+        "thumb": "assets/produtos/masculino/spectre-ghost-01-thumb.webp",
+        "w": 800,
+        "h": 799,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "rayhaan-cedrus-blanc",
+    "nome": "Cedrus Blanc",
+    "marca": "Rayhaan",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco creme com etiqueta dourada. Pela apresentação, combina cítricos e madeiras de cedro.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/rayhaan-cedrus-blanc-01.webp",
+        "thumb": "assets/produtos/masculino/rayhaan-cedrus-blanc-01-thumb.webp",
+        "w": 720,
+        "h": 958,
+        "tw": 376,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "fada",
+    "nome": "Fada",
+    "marca": "",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco azul-marinho com caligrafia dourada. Apresentado com especiarias, lavanda e madeiras.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/fada-01.webp",
+        "thumb": "assets/produtos/masculino/fada-01-thumb.webp",
+        "w": 800,
+        "h": 796,
+        "tw": 400,
+        "th": 398
+      },
+      {
+        "src": "assets/produtos/masculino/fada-02.webp",
+        "thumb": "assets/produtos/masculino/fada-02-thumb.webp",
+        "w": 800,
+        "h": 736,
+        "tw": 400,
+        "th": 368
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "leao-negro",
+    "nome": "Leão Negro",
+    "marca": "",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "masculino",
+    "descricao": "Frasco preto fosco com cabeça de leão dourada em relevo. Confirmar marca e notas com o vendedor.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "masculino",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/leao-negro-01.webp",
+        "thumb": "assets/produtos/masculino/leao-negro-01-thumb.webp",
+        "w": 800,
+        "h": 698,
+        "tw": 400,
+        "th": 349
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-yara",
+    "nome": "Yara",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "volume": "100 ml",
+    "descricao": "Um dos femininos árabes mais procurados. Doce, cremoso e frutado: orquídea e tangerina na saída, frutas tropicais no coração e baunilha com almíscar no fundo.",
+    "familia_olfativa": "Oriental floral gourmand",
+    "notas": {
+      "topo": [
+        "orquídea",
+        "heliotrópio",
+        "tangerina"
+      ],
+      "coracao": [
+        "frutas tropicais",
+        "acorde gourmand"
+      ],
+      "fundo": [
+        "baunilha",
+        "almíscar",
+        "sândalo"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "encontro"
+    ],
+    "destaque": true,
+    "revisar": false,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/lattafa-yara-01.webp",
+        "thumb": "assets/produtos/feminino/lattafa-yara-01-thumb.webp",
+        "w": 800,
+        "h": 590,
+        "tw": 400,
+        "th": 295
+      },
+      {
+        "src": "assets/produtos/feminino/lattafa-yara-02.webp",
+        "thumb": "assets/produtos/feminino/lattafa-yara-02-thumb.webp",
+        "w": 800,
+        "h": 528,
+        "tw": 400,
+        "th": 264
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-yara-moi",
+    "nome": "Yara Moi",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Versão branca e dourada da linha Yara. Floral branco luminoso com toque adocicado.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/lattafa-yara-moi-01.webp",
+        "thumb": "assets/produtos/feminino/lattafa-yara-moi-01-thumb.webp",
+        "w": 799,
+        "h": 1000,
+        "tw": 400,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-dalal",
+    "nome": "Dalal",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Doçura frutada, flores luminosas e um fundo cremoso. Frasco dourado trabalhado, com caixa branca e dourada.",
+    "familia_olfativa": "Floral frutado",
+    "notas": {
+      "topo": [
+        "maçã",
+        "mandarina"
+      ],
+      "coracao": [
+        "ylang-ylang",
+        "jasmim",
+        "flor de laranjeira"
+      ],
+      "fundo": [
+        "baunilha",
+        "almíscar",
+        "musgo de carvalho"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "encontro"
+    ],
+    "destaque": true,
+    "revisar": false,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/lattafa-dalal-01.webp",
+        "thumb": "assets/produtos/feminino/lattafa-dalal-01-thumb.webp",
+        "w": 800,
+        "h": 800,
+        "tw": 400,
+        "th": 400
+      },
+      {
+        "src": "assets/produtos/feminino/lattafa-dalal-02.webp",
+        "thumb": "assets/produtos/feminino/lattafa-dalal-02-thumb.webp",
+        "w": 800,
+        "h": 670,
+        "tw": 400,
+        "th": 335
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-fakhar-women",
+    "nome": "Fakhar Women",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Frasco redondo rosé da linha Fakhar. Frutado-floral com romã e lírio, tuberosa e jasmim no coração e fundo cremoso de baunilha e sândalo.",
+    "familia_olfativa": "Floral frutado",
+    "notas": {
+      "topo": [
+        "romã",
+        "lírio",
+        "frutas"
+      ],
+      "coracao": [
+        "tuberosa",
+        "jasmim",
+        "rosa"
+      ],
+      "fundo": [
+        "baunilha",
+        "sândalo",
+        "almíscar"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "noite",
+      "encontro"
+    ],
+    "destaque": true,
+    "revisar": false,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/lattafa-fakhar-women-01.webp",
+        "thumb": "assets/produtos/feminino/lattafa-fakhar-women-01-thumb.webp",
+        "w": 718,
+        "h": 1000,
+        "tw": 359,
+        "th": 500
+      },
+      {
+        "src": "assets/produtos/feminino/lattafa-fakhar-women-02.webp",
+        "thumb": "assets/produtos/feminino/lattafa-fakhar-women-02-thumb.webp",
+        "w": 800,
+        "h": 822,
+        "tw": 400,
+        "th": 411
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "asdaaf-ameerat-al-arab",
+    "nome": "Ameerat Al Arab",
+    "marca": "Asdaaf (Lattafa)",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "volume": "100 ml",
+    "descricao": "Feminino da Asdaaf, selo do grupo Lattafa. Frasco bordô com tampa dourada trabalhada; proposta elegante e sofisticada.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/asdaaf-ameerat-al-arab-01.webp",
+        "thumb": "assets/produtos/feminino/asdaaf-ameerat-al-arab-01-thumb.webp",
+        "w": 800,
+        "h": 685,
+        "tw": 400,
+        "th": 342
+      },
+      {
+        "src": "assets/produtos/feminino/asdaaf-ameerat-al-arab-02.webp",
+        "thumb": "assets/produtos/feminino/asdaaf-ameerat-al-arab-02-thumb.webp",
+        "w": 800,
+        "h": 728,
+        "tw": 400,
+        "th": 364
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "al-wataniah-shagaf-al-ward",
+    "nome": "Shagaf Al Ward",
+    "marca": "Al Wataniah",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Floral romântico com pingente de borla. Rosa de maio e jasmim na saída, tuberosa no coração e fundo de âmbar e cedro.",
+    "familia_olfativa": "Floral",
+    "notas": {
+      "topo": [
+        "rosa de maio",
+        "jasmim",
+        "osmanthus"
+      ],
+      "coracao": [
+        "narciso",
+        "tuberosa"
+      ],
+      "fundo": [
+        "âmbar",
+        "cedro"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "encontro"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/al-wataniah-shagaf-al-ward-01.webp",
+        "thumb": "assets/produtos/feminino/al-wataniah-shagaf-al-ward-01-thumb.webp",
+        "w": 800,
+        "h": 739,
+        "tw": 400,
+        "th": 369
+      },
+      {
+        "src": "assets/produtos/feminino/al-wataniah-shagaf-al-ward-02.webp",
+        "thumb": "assets/produtos/feminino/al-wataniah-shagaf-al-ward-02-thumb.webp",
+        "w": 800,
+        "h": 799,
+        "tw": 400,
+        "th": 399
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "al-wataniah-durrat-al-aroos",
+    "nome": "Durrat Al Aroos",
+    "marca": "Al Wataniah",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Frasco rosé canelado com borla preta. O nome significa “pérola da noiva” — proposta delicada e romântica.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/al-wataniah-durrat-al-aroos-01.webp",
+        "thumb": "assets/produtos/feminino/al-wataniah-durrat-al-aroos-01-thumb.webp",
+        "w": 800,
+        "h": 796,
+        "tw": 400,
+        "th": 398
+      },
+      {
+        "src": "assets/produtos/feminino/al-wataniah-durrat-al-aroos-02.webp",
+        "thumb": "assets/produtos/feminino/al-wataniah-durrat-al-aroos-02-thumb.webp",
+        "w": 800,
+        "h": 793,
+        "tw": 400,
+        "th": 397
+      },
+      {
+        "src": "assets/produtos/feminino/al-wataniah-durrat-al-aroos-03.webp",
+        "thumb": "assets/produtos/feminino/al-wataniah-durrat-al-aroos-03-thumb.webp",
+        "w": 800,
+        "h": 989,
+        "tw": 400,
+        "th": 495
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "al-wataniah-sabah-al-ward",
+    "nome": "Sabah Al Ward",
+    "marca": "Al Wataniah",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Frasco pink com tampa facetada e caixa bordô com arabescos dourados. Floral feminino de presença.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/al-wataniah-sabah-al-ward-01.webp",
+        "thumb": "assets/produtos/feminino/al-wataniah-sabah-al-ward-01-thumb.webp",
+        "w": 800,
+        "h": 697,
+        "tw": 400,
+        "th": 348
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "maison-alhambra-delilah-blanc",
+    "nome": "Delilah Blanc",
+    "marca": "Maison Alhambra",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Frasco fosco branco com tampa prateada. Apresentado com bergamota, pêssego e flores brancas: floral limpo e delicado.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/maison-alhambra-delilah-blanc-01.webp",
+        "thumb": "assets/produtos/feminino/maison-alhambra-delilah-blanc-01-thumb.webp",
+        "w": 800,
+        "h": 948,
+        "tw": 400,
+        "th": 474
+      },
+      {
+        "src": "assets/produtos/feminino/maison-alhambra-delilah-blanc-02.webp",
+        "thumb": "assets/produtos/feminino/maison-alhambra-delilah-blanc-02-thumb.webp",
+        "w": 800,
+        "h": 798,
+        "tw": 400,
+        "th": 399
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "carolina-herrera-212-vip-rose",
+    "nome": "212 VIP Rosé",
+    "marca": "Carolina Herrera",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Frasco rosé em formato de garrafa de champanhe. Festivo e frutado, com champanhe rosé e pimenta rosa na saída.",
+    "familia_olfativa": "Floral frutado",
+    "notas": {
+      "topo": [
+        "champanhe rosé",
+        "pimenta rosa"
+      ],
+      "coracao": [
+        "flor de pêssego"
+      ],
+      "fundo": [
+        "almíscar",
+        "madeiras"
+      ]
+    },
+    "ocasiao": [
+      "noite",
+      "festa"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/carolina-herrera-212-vip-rose-01.webp",
+        "thumb": "assets/produtos/feminino/carolina-herrera-212-vip-rose-01-thumb.webp",
+        "w": 800,
+        "h": 800,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "dolce-gabbana-light-blue",
+    "nome": "Light Blue",
+    "marca": "Dolce & Gabbana",
+    "tipo": "perfume",
+    "subtipo": "Eau de Toilette",
+    "genero": "feminino",
+    "descricao": "Clássico de verão: limão siciliano e maçã verde sobre um fundo leve de cedro e almíscar. Fresco, limpo e muito versátil.",
+    "familia_olfativa": "Floral frutado cítrico",
+    "notas": {
+      "topo": [
+        "limão siciliano",
+        "maçã",
+        "cedro"
+      ],
+      "coracao": [
+        "bambu",
+        "jasmim",
+        "rosa branca"
+      ],
+      "fundo": [
+        "cedro",
+        "âmbar",
+        "almíscar"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "verão",
+      "trabalho"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/dolce-gabbana-light-blue-01.webp",
+        "thumb": "assets/produtos/feminino/dolce-gabbana-light-blue-01-thumb.webp",
+        "w": 800,
+        "h": 800,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "dolce-gabbana-light-blue-eau-intense",
+    "nome": "Light Blue Eau Intense",
+    "marca": "Dolce & Gabbana",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "volume": "100 ml",
+    "descricao": "Versão mais concentrada do Light Blue, com o mesmo espírito cítrico e solar e maior duração na pele.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/dolce-gabbana-light-blue-eau-intense-01.webp",
+        "thumb": "assets/produtos/feminino/dolce-gabbana-light-blue-eau-intense-01-thumb.webp",
+        "w": 795,
+        "h": 1000,
+        "tw": 398,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "la-bomba",
+    "nome": "La Bomba",
+    "marca": "",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "volume": "80 ml",
+    "descricao": "Frasco com tampa em forma de borboleta pink. Confirmar marca e notas com o vendedor.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/la-bomba-01.webp",
+        "thumb": "assets/produtos/feminino/la-bomba-01-thumb.webp",
+        "w": 800,
+        "h": 816,
+        "tw": 400,
+        "th": 408
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "orientica-fleur-de-orientica",
+    "nome": "Fleur de Orientica",
+    "marca": "Orientica",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Frasco branco com escultura rose gold. Apresentado com cítricos, pêssego, flores brancas e baunilha.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/orientica-fleur-de-orientica-01.webp",
+        "thumb": "assets/produtos/feminino/orientica-fleur-de-orientica-01-thumb.webp",
+        "w": 720,
+        "h": 899,
+        "tw": 400,
+        "th": 499
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "asdaaf-raneen",
+    "nome": "Raneen",
+    "marca": "Asdaaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Frasco rosa com capa metálica rendada de flores. Apresentado com frutas, flores brancas e baunilha.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/asdaaf-raneen-01.webp",
+        "thumb": "assets/produtos/feminino/asdaaf-raneen-01-thumb.webp",
+        "w": 720,
+        "h": 958,
+        "tw": 376,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "brand-collection-320",
+    "nome": "Nº 320 — Fame Couture",
+    "marca": "Brand Collection",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "volume": "25 ml",
+    "descricao": "Perfume de bolso da Brand Collection (25 ml), linha de fragrâncias inspiradas em perfumes famosos.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/brand-collection-320-01.webp",
+        "thumb": "assets/produtos/feminino/brand-collection-320-01-thumb.webp",
+        "w": 720,
+        "h": 746,
+        "tw": 400,
+        "th": 414
+      },
+      {
+        "src": "assets/produtos/feminino/brand-collection-320-02.webp",
+        "thumb": "assets/produtos/feminino/brand-collection-320-02-thumb.webp",
+        "w": 635,
+        "h": 697,
+        "tw": 400,
+        "th": 439
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "armaf-infinity",
+    "nome": "Infinity",
+    "marca": "Armaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Frasco branco com aro dourado e caixa dourada facetada. Apresentado com cítricos, flores brancas e frescor gelado.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/armaf-infinity-01.webp",
+        "thumb": "assets/produtos/feminino/armaf-infinity-01-thumb.webp",
+        "w": 720,
+        "h": 700,
+        "tw": 400,
+        "th": 389
+      },
+      {
+        "src": "assets/produtos/feminino/armaf-infinity-02.webp",
+        "thumb": "assets/produtos/feminino/armaf-infinity-02-thumb.webp",
+        "w": 720,
+        "h": 788,
+        "tw": 365,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-queen-of-arabia",
+    "nome": "Queen of Arabia",
+    "marca": "Lattafa Pride",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "volume": "100 ml",
+    "descricao": "Frasco verde e dourado com tampa em forma de coroa, da linha premium Lattafa Pride.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "feminino",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/lattafa-queen-of-arabia-01.webp",
+        "thumb": "assets/produtos/feminino/lattafa-queen-of-arabia-01-thumb.webp",
+        "w": 720,
+        "h": 720,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-tharwah-gold",
+    "nome": "Tharwah Gold",
+    "marca": "Lattafa Pride",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco dourado com símbolo de átomo, da linha Lattafa Pride. Apresentado com cítricos, lavanda, flores brancas e baunilha.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/lattafa-tharwah-gold-01.webp",
+        "thumb": "assets/produtos/unissex/lattafa-tharwah-gold-01-thumb.webp",
+        "w": 720,
+        "h": 617,
+        "tw": 400,
+        "th": 343
+      },
+      {
+        "src": "assets/produtos/unissex/lattafa-tharwah-gold-02.webp",
+        "thumb": "assets/produtos/unissex/lattafa-tharwah-gold-02-thumb.webp",
+        "w": 609,
+        "h": 1000,
+        "tw": 304,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-atheeri",
+    "nome": "Atheeri",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco com colmeia dourada e abelha na tampa. Proposta quente e melada.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/lattafa-atheeri-01.webp",
+        "thumb": "assets/produtos/unissex/lattafa-atheeri-01-thumb.webp",
+        "w": 720,
+        "h": 713,
+        "tw": 400,
+        "th": 396
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-fakhar-gold",
+    "nome": "Fakhar Gold",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco redondo dourado da linha Fakhar, com caixa dourada em relevo.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/lattafa-fakhar-gold-01.webp",
+        "thumb": "assets/produtos/unissex/lattafa-fakhar-gold-01-thumb.webp",
+        "w": 611,
+        "h": 1000,
+        "tw": 306,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-mohra",
+    "nome": "Mohra",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco escuro com tampa de cristal e borla vermelha.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/lattafa-mohra-01.webp",
+        "thumb": "assets/produtos/unissex/lattafa-mohra-01-thumb.webp",
+        "w": 562,
+        "h": 1000,
+        "tw": 281,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-pure-crystal",
+    "nome": "Pure Crystal",
+    "marca": "Lattafa Pride",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco âmbar em forma de lanterna, da linha Lattafa Pride. Apresentado com frutas vermelhas, especiarias e baunilha.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/lattafa-pure-crystal-01.webp",
+        "thumb": "assets/produtos/unissex/lattafa-pure-crystal-01-thumb.webp",
+        "w": 720,
+        "h": 720,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-afeef",
+    "nome": "Afeef",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco dourado canelado com tampa esculpida em pavões. Peça de presença na penteadeira.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/lattafa-afeef-01.webp",
+        "thumb": "assets/produtos/unissex/lattafa-afeef-01-thumb.webp",
+        "w": 720,
+        "h": 871,
+        "tw": 400,
+        "th": 484
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "manaal",
+    "nome": "Manaal",
+    "marca": "",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco verde em forma de coluna, com estojo de couro. A arte do produto destaca bergamota e lavanda, pistache, amêndoa e flores brancas, e fundo de baunilha, cacau e sândalo.",
+    "familia_olfativa": "Gourmand floral",
+    "notas": {
+      "topo": [
+        "bergamota",
+        "lavanda"
+      ],
+      "coracao": [
+        "pistache",
+        "amêndoa",
+        "flores brancas"
+      ],
+      "fundo": [
+        "baunilha",
+        "cacau",
+        "sândalo"
+      ]
+    },
+    "ocasiao": [
+      "dia",
+      "noite"
+    ],
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/manaal-01.webp",
+        "thumb": "assets/produtos/unissex/manaal-01-thumb.webp",
+        "w": 800,
+        "h": 731,
+        "tw": 400,
+        "th": 365
+      },
+      {
+        "src": "assets/produtos/unissex/manaal-02.webp",
+        "thumb": "assets/produtos/unissex/manaal-02-thumb.webp",
+        "w": 800,
+        "h": 797,
+        "tw": 400,
+        "th": 398
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "philos-pura",
+    "nome": "Philos Pura",
+    "marca": "Maison Alhambra",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco roxo com medalhão dourado.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/philos-pura-01.webp",
+        "thumb": "assets/produtos/unissex/philos-pura-01-thumb.webp",
+        "w": 720,
+        "h": 720,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "serpente-dourada",
+    "nome": "Serpente Dourada",
+    "marca": "",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "descricao": "Frasco com tampa dourada envolvida por uma serpente e estojo prateado com textura de pele de cobra. Confirmar marca e notas com o vendedor.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "unissex",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/serpente-dourada-01.webp",
+        "thumb": "assets/produtos/unissex/serpente-dourada-01-thumb.webp",
+        "w": 711,
+        "h": 1000,
+        "tw": 356,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "victorias-secret-bare-vanilla",
+    "nome": "Bare Vanilla — Mist + Loção",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Fragrance mist + loção",
+    "genero": "feminino",
+    "volume": "250 ml + 236 ml",
+    "descricao": "Dupla da fragrância Bare Vanilla: body splash e loção hidratante perfumada. Baunilha macia e aconchegante.",
+    "como_usar": "Aplique a loção após o banho e borrife o mist sobre a pele para prolongar o perfume.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-bare-vanilla-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-bare-vanilla-01-thumb.webp",
+        "w": 800,
+        "h": 799,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "victorias-secret-amber-romance",
+    "nome": "Amber Romance",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Fragrance mist",
+    "genero": "feminino",
+    "volume": "250 ml",
+    "descricao": "Body splash quente e adocicado da Victoria's Secret, com acorde de âmbar.",
+    "como_usar": "Borrife sobre a pele e o cabelo ao longo do dia.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-amber-romance-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-amber-romance-01-thumb.webp",
+        "w": 750,
+        "h": 1000,
+        "tw": 375,
+        "th": 500
+      },
+      {
+        "src": "assets/produtos/feminino/victorias-secret-amber-romance-02.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-amber-romance-02-thumb.webp",
+        "w": 750,
+        "h": 1000,
+        "tw": 375,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "victorias-secret-pure-seduction",
+    "nome": "Pure Seduction",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Fragrance mist",
+    "genero": "feminino",
+    "volume": "250 ml",
+    "descricao": "Body splash frutado: ameixa vermelha e frésia. Um dos mais vendidos da marca.",
+    "como_usar": "Borrife sobre a pele e o cabelo ao longo do dia.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-pure-seduction-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-pure-seduction-01-thumb.webp",
+        "w": 797,
+        "h": 1000,
+        "tw": 398,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "victorias-secret-velvet-petals",
+    "nome": "Velvet Petals",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Fragrance mist",
+    "genero": "feminino",
+    "volume": "250 ml",
+    "descricao": "Body splash floral e cremoso da Victoria's Secret.",
+    "como_usar": "Borrife sobre a pele e o cabelo ao longo do dia.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-velvet-petals-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-velvet-petals-01-thumb.webp",
+        "w": 751,
+        "h": 1000,
+        "tw": 375,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "victorias-secret-love-spell",
+    "nome": "Love Spell",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Fragrance mist",
+    "genero": "feminino",
+    "volume": "250 ml",
+    "descricao": "Body splash de flor de cerejeira e pêssego, clássico da marca.",
+    "como_usar": "Borrife sobre a pele e o cabelo ao longo do dia.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-love-spell-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-love-spell-01-thumb.webp",
+        "w": 564,
+        "h": 1000,
+        "tw": 282,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "victorias-secret-coconut-passion",
+    "nome": "Coconut Passion",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Fragrance mist",
+    "genero": "feminino",
+    "volume": "250 ml",
+    "descricao": "Body splash solar de coco e baunilha, com cara de verão.",
+    "como_usar": "Borrife sobre a pele e o cabelo ao longo do dia.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-coconut-passion-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-coconut-passion-01-thumb.webp",
+        "w": 800,
+        "h": 799,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "victorias-secret-aqua-kiss",
+    "nome": "Aqua Kiss",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Fragrance mist",
+    "genero": "feminino",
+    "volume": "250 ml",
+    "descricao": "Body splash fresco e floral, leve para o dia a dia e o calor.",
+    "como_usar": "Borrife sobre a pele e o cabelo ao longo do dia.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-aqua-kiss-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-aqua-kiss-01-thumb.webp",
+        "w": 800,
+        "h": 994,
+        "tw": 400,
+        "th": 497
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "victorias-secret-linha-shimmer",
+    "nome": "Linha Shimmer — Mists e Loções",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Fragrance mist + loção",
+    "genero": "feminino",
+    "descricao": "Body splashes e loções com brilho (shimmer) da Victoria's Secret, em várias fragrâncias.",
+    "como_usar": "Aplique na pele para perfumar e dar um brilho sutil.",
+    "destaque": false,
+    "revisar": true,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-linha-shimmer-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-linha-shimmer-01-thumb.webp",
+        "w": 720,
+        "h": 472,
+        "tw": 400,
+        "th": 262
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-perfume-mist",
+    "nome": "Perfume Mist (várias fragrâncias)",
+    "marca": "Lattafa",
+    "tipo": "produto",
+    "subtipo": "Perfume mist",
+    "genero": "feminino",
+    "descricao": "Body mists da Lattafa em frascos coloridos canelados, nas fragrâncias das linhas Yara, Mayar e outras.",
+    "como_usar": "Borrife sobre a pele e o cabelo; ótimo para reforçar o perfume da mesma linha.",
+    "combina_com": [
+      "lattafa-yara"
+    ],
+    "destaque": false,
+    "revisar": true,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/lattafa-perfume-mist-01.webp",
+        "thumb": "assets/produtos/feminino/lattafa-perfume-mist-01-thumb.webp",
+        "w": 800,
+        "h": 801,
+        "tw": 400,
+        "th": 400
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "mugler-angel-body-cream",
+    "nome": "Angel — Creme Perfumado",
+    "marca": "Mugler",
+    "tipo": "produto",
+    "subtipo": "Perfuming body cream",
+    "genero": "feminino",
+    "volume": "200 ml",
+    "descricao": "Creme corporal perfumado com a fragrância Angel, no pote de estrelas da Mugler. Hidrata e deixa o perfume na pele.",
+    "como_usar": "Aplique no corpo após o banho, com a pele ainda levemente úmida.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "corpo",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/mugler-angel-body-cream-01.webp",
+        "thumb": "assets/produtos/feminino/mugler-angel-body-cream-01-thumb.webp",
+        "w": 800,
+        "h": 832,
+        "tw": 400,
+        "th": 416
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "medicube-pdrn-pink-peptide-serum",
+    "nome": "PDRN Pink Peptide Serum",
+    "marca": "Medicube",
+    "tipo": "produto",
+    "subtipo": "Sérum facial",
+    "genero": "unissex",
+    "volume": "30 ml",
+    "descricao": "Sérum facial coreano com PDRN (sodium DNA) a 1% e complexo de 5 peptídeos, voltado para viço e regeneração da pele.",
+    "como_usar": "Após a limpeza, aplique algumas gotas no rosto e espalhe com leves batidinhas.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "skincare",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/medicube-pdrn-pink-peptide-serum-01.webp",
+        "thumb": "assets/produtos/unissex/medicube-pdrn-pink-peptide-serum-01-thumb.webp",
+        "w": 800,
+        "h": 758,
+        "tw": 400,
+        "th": 379
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "medicube-red-succinic-acid-peeling-pad",
+    "nome": "Red Succinic Acid Peeling Pad",
+    "marca": "Medicube",
+    "tipo": "produto",
+    "subtipo": "Discos esfoliantes",
+    "genero": "unissex",
+    "descricao": "Discos esfoliantes para pele oleosa, acneica e com poros obstruídos. Combinam ácido succínico, BHA (ácido salicílico), niacinamida e pantenol. 70 discos.",
+    "como_usar": "Após a limpeza, passe um disco no rosto evitando os olhos; não precisa enxaguar.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "skincare",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/medicube-red-succinic-acid-peeling-pad-01.webp",
+        "thumb": "assets/produtos/unissex/medicube-red-succinic-acid-peeling-pad-01-thumb.webp",
+        "w": 622,
+        "h": 1000,
+        "tw": 311,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "medicube-zero-pore-pad",
+    "nome": "Zero Pore Pad",
+    "marca": "Medicube",
+    "tipo": "produto",
+    "subtipo": "Discos esfoliantes",
+    "genero": "unissex",
+    "descricao": "Discos de esfoliação suave com AHA, BHA, pantenol, alantoína e ácido hialurônico, para reduzir a aparência dos poros e uniformizar a textura. 70 discos.",
+    "como_usar": "Após a limpeza, passe um disco no rosto evitando a área dos olhos, de manhã e/ou à noite.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "skincare",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/medicube-zero-pore-pad-01.webp",
+        "thumb": "assets/produtos/unissex/medicube-zero-pore-pad-01-thumb.webp",
+        "w": 800,
+        "h": 963,
+        "tw": 400,
+        "th": 482
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "numbuzin-no9-eye-cream",
+    "nome": "No.9 NAD+ Retinol Volumetox Eye Cream",
+    "marca": "Numbuzin",
+    "tipo": "produto",
+    "subtipo": "Creme para área dos olhos",
+    "genero": "unissex",
+    "descricao": "Creme coreano para a área dos olhos com retinol e NAD+, em aplicador tipo seringa.",
+    "como_usar": "À noite, aplique uma pequena quantidade ao redor dos olhos e espalhe com leves batidinhas.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "skincare",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/numbuzin-no9-eye-cream-01.webp",
+        "thumb": "assets/produtos/unissex/numbuzin-no9-eye-cream-01-thumb.webp",
+        "w": 800,
+        "h": 770,
+        "tw": 400,
+        "th": 385
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "celimax-retinal-shot",
+    "nome": "Retinal Shot Tightening Booster",
+    "marca": "Celimax",
+    "tipo": "produto",
+    "subtipo": "Booster facial",
+    "genero": "unissex",
+    "descricao": "Booster coreano com retinal, voltado para firmeza e textura da pele.",
+    "como_usar": "À noite, aplique uma fina camada no rosto limpo; use protetor solar durante o dia.",
+    "destaque": false,
+    "revisar": false,
+    "categoria": "skincare",
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/celimax-retinal-shot-01.webp",
+        "thumb": "assets/produtos/unissex/celimax-retinal-shot-01-thumb.webp",
+        "w": 603,
+        "h": 1000,
+        "tw": 302,
+        "th": 500
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-my-yara-collection",
+    "nome": "My Yara Collection — Kit",
+    "marca": "Lattafa",
+    "tipo": "produto",
+    "subtipo": "Kit de miniaturas",
+    "genero": "feminino",
+    "descricao": "Kit com quatro miniaturas da linha Yara, para conhecer as versões da família antes de escolher a sua.",
+    "como_usar": "Ótimo para presentear ou levar na bolsa.",
+    "combina_com": [
+      "lattafa-yara",
+      "lattafa-yara-moi"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "kits",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/lattafa-my-yara-collection-01.webp",
+        "thumb": "assets/produtos/feminino/lattafa-my-yara-collection-01-thumb.webp",
+        "w": 800,
+        "h": 476,
+        "tw": 400,
+        "th": 238
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-asad-collection",
+    "nome": "Asad Collection — Kit",
+    "marca": "Lattafa",
+    "tipo": "produto",
+    "subtipo": "Kit de miniaturas",
+    "genero": "masculino",
+    "descricao": "Kit com quatro miniaturas da linha Asad, entre elas Asad Elixir e Asad Bourbon.",
+    "como_usar": "Ótimo para presentear e testar as versões da linha.",
+    "combina_com": [
+      "lattafa-asad-bourbon",
+      "lattafa-asad-elixir"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "kits",
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/lattafa-asad-collection-01.webp",
+        "thumb": "assets/produtos/masculino/lattafa-asad-collection-01-thumb.webp",
+        "w": 600,
+        "h": 400,
+        "tw": 400,
+        "th": 267
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-queen-of-arabia-gift-set",
+    "nome": "Queen of Arabia — Gift Set",
+    "marca": "Lattafa Pride",
+    "tipo": "produto",
+    "subtipo": "Gift set",
+    "genero": "feminino",
+    "descricao": "Kit presente da linha Queen of Arabia, com perfume, miniatura e desodorante na mesma fragrância.",
+    "como_usar": "Use o desodorante e o perfume juntos para a fragrância durar mais.",
+    "combina_com": [
+      "lattafa-queen-of-arabia"
+    ],
+    "destaque": false,
+    "revisar": false,
+    "categoria": "kits",
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/lattafa-queen-of-arabia-gift-set-01.webp",
+        "thumb": "assets/produtos/feminino/lattafa-queen-of-arabia-gift-set-01-thumb.webp",
+        "w": 720,
+        "h": 509,
+        "tw": 400,
+        "th": 283
+      }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": "lattafa-the-kingdom",
+    "nome": "The Kingdom",
+    "marca": "Lattafa",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "volume": "100 ml",
+    "descricao": "Eau de parfum da linha The Kingdom, da Lattafa. A linha tem versões masculina e feminina com o mesmo nome; confirme a versão com o vendedor.",
+    "ocasiao": [],
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/lattafa-the-kingdom-01.webp",
+        "thumb": "assets/produtos/masculino/lattafa-the-kingdom-01-thumb.webp",
+        "w": 591,
+        "h": 800,
+        "tw": 296,
+        "th": 400
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": true,
+    "categoria": "unissex"
+  },
+  {
+    "id": "asdaaf-ameerat-al-arab-sugar-crown",
+    "nome": "Ameerat Al Arab Sugar Crown",
+    "marca": "Asdaaf",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "feminino",
+    "descricao": "Versão Sugar Crown da linha Ameerat Al Arab, da Asdaaf, em frasco de veludo rosa com tampa dourada. Confirmar volume e notas com o vendedor.",
+    "ocasiao": [],
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/asdaaf-ameerat-al-arab-sugar-crown-01.webp",
+        "thumb": "assets/produtos/feminino/asdaaf-ameerat-al-arab-sugar-crown-01-thumb.webp",
+        "w": 699,
+        "h": 800,
+        "tw": 350,
+        "th": 400
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": true,
+    "categoria": "feminino"
+  },
+  {
+    "id": "afnan-9pm-rebel-kit",
+    "nome": "9 PM Rebel — Kit",
+    "marca": "Afnan",
+    "tipo": "produto",
+    "subtipo": "Kit",
+    "genero": "masculino",
+    "descricao": "Kit masculino da linha 9 PM Rebel, da Afnan: perfume (100 ml), gel de banho (150 ml) e spray perfumado (150 ml).",
+    "como_usar": "Perfume nos pontos do corpo; gel de banho e spray no dia a dia.",
+    "combina_com": [],
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/afnan-9pm-rebel-kit-01.webp",
+        "thumb": "assets/produtos/masculino/afnan-9pm-rebel-kit-01-thumb.webp",
+        "w": 800,
+        "h": 660,
+        "tw": 400,
+        "th": 330
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": true,
+    "categoria": "kits"
+  },
+  {
+    "id": "lattafa-pride-vintage-radio-kit",
+    "nome": "Vintage Radio — Gift Set",
+    "marca": "Lattafa Pride",
+    "tipo": "produto",
+    "subtipo": "Kit",
+    "genero": "unissex",
+    "descricao": "Kit da linha Vintage Radio, da Lattafa Pride, com perfume (100 ml), miniatura de perfume (20 ml) e spray perfumado (200 ml). Vendido como unissex.",
+    "como_usar": "Perfume nos pontos do corpo; spray para retoque ao longo do dia.",
+    "combina_com": [],
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/lattafa-pride-vintage-radio-kit-01.webp",
+        "thumb": "assets/produtos/unissex/lattafa-pride-vintage-radio-kit-01-thumb.webp",
+        "w": 800,
+        "h": 629,
+        "tw": 400,
+        "th": 314
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": false,
+    "categoria": "kits"
+  },
+  {
+    "id": "lattafa-pride-art-of-universe-kit",
+    "nome": "Art of Universe — Gift Set",
+    "marca": "Lattafa Pride",
+    "tipo": "produto",
+    "subtipo": "Kit",
+    "genero": "unissex",
+    "descricao": "Kit da linha Art of Universe, da Lattafa Pride, com perfume (100 ml), miniatura de perfume (20 ml) e spray perfumado (200 ml). Vendido como unissex.",
+    "como_usar": "Perfume nos pontos do corpo; spray para retoque ao longo do dia.",
+    "combina_com": [],
+    "imagens": [
+      {
+        "src": "assets/produtos/unissex/lattafa-pride-art-of-universe-kit-01.webp",
+        "thumb": "assets/produtos/unissex/lattafa-pride-art-of-universe-kit-01-thumb.webp",
+        "w": 800,
+        "h": 717,
+        "tw": 400,
+        "th": 358
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": false,
+    "categoria": "kits"
+  },
+  {
+    "id": "armaf-club-de-nuit-woman-corpo",
+    "nome": "Club de Nuit Woman — Linha corporal",
+    "marca": "Armaf",
+    "tipo": "produto",
+    "subtipo": "Linha corporal",
+    "genero": "feminino",
+    "descricao": "Linha corporal Club de Nuit Woman, da Armaf: névoa perfumada com brilho (250 ml), body spray (50 ml) e loção corporal (100 ml). A foto também mostra o frasco de perfume dourado; confirme com o vendedor se ele acompanha o kit.",
+    "como_usar": "Loção e névoa depois do banho; body spray para retoque ao longo do dia.",
+    "combina_com": [],
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/armaf-club-de-nuit-woman-corpo-01.webp",
+        "thumb": "assets/produtos/feminino/armaf-club-de-nuit-woman-corpo-01-thumb.webp",
+        "w": 800,
+        "h": 784,
+        "tw": 400,
+        "th": 392
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": true,
+    "categoria": "corpo"
+  },
+  {
+    "id": "armaf-club-de-nuit-intense-man-kit",
+    "nome": "Club de Nuit Intense Man — Kit",
+    "marca": "Armaf",
+    "tipo": "produto",
+    "subtipo": "Kit",
+    "genero": "masculino",
+    "descricao": "Kit masculino da linha Club de Nuit Intense Man, da Armaf: perfume (105 ml), miniatura de perfume (10 ml), gel de banho (100 ml) e body spray (200 ml).",
+    "como_usar": "Perfume nos pontos do corpo; gel de banho e body spray no dia a dia.",
+    "combina_com": [
+      "armaf-club-de-nuit-intense-man"
+    ],
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/armaf-club-de-nuit-intense-man-kit-01.webp",
+        "thumb": "assets/produtos/masculino/armaf-club-de-nuit-intense-man-kit-01-thumb.webp",
+        "w": 661,
+        "h": 800,
+        "tw": 330,
+        "th": 400
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": false,
+    "categoria": "kits"
+  },
+  {
+    "id": "victorias-secret-pomegranate-lotus-kit",
+    "nome": "Pomegranate & Lotus — Kit corporal",
+    "marca": "Victoria's Secret",
+    "tipo": "produto",
+    "subtipo": "Kit corporal",
+    "genero": "feminino",
+    "descricao": "Kit corporal da linha Pomegranate & Lotus (Balance), da Victoria's Secret, com creme de banho (75 ml), esfoliante corporal (85 g), loção hidratante (75 ml) e névoa perfumada (75 ml), em bolsa transparente.",
+    "como_usar": "Creme de banho no banho; esfoliante antes da loção; névoa para retoque ao longo do dia.",
+    "combina_com": [],
+    "imagens": [
+      {
+        "src": "assets/produtos/feminino/victorias-secret-pomegranate-lotus-kit-01.webp",
+        "thumb": "assets/produtos/feminino/victorias-secret-pomegranate-lotus-kit-01-thumb.webp",
+        "w": 544,
+        "h": 800,
+        "tw": 272,
+        "th": 400
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": false,
+    "categoria": "corpo"
+  },
+  {
+    "id": "afnan-9pm-night-out",
+    "nome": "9 PM Night Out",
+    "marca": "Afnan",
+    "tipo": "perfume",
+    "subtipo": "Eau de Parfum",
+    "genero": "unissex",
+    "volume": "100 ml",
+    "descricao": "Eau de parfum da linha 9 PM, da Afnan, na versão Night Out, em frasco preto texturizado. Confirmar as notas com o vendedor.",
+    "ocasiao": [],
+    "imagens": [
+      {
+        "src": "assets/produtos/masculino/afnan-9pm-night-out-01.webp",
+        "thumb": "assets/produtos/masculino/afnan-9pm-night-out-01-thumb.webp",
+        "w": 549,
+        "h": 800,
+        "tw": 275,
+        "th": 400
+      }
+    ],
+    "destaque": false,
+    "disponivel": true,
+    "revisar": true,
+    "categoria": "unissex"
+  }
+]

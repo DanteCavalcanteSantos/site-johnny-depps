@@ -1,0 +1,232 @@
+/* Johnny Depps Oficial — catálogo, filtros, modal e links de WhatsApp */
+(() => {
+  'use strict';
+
+  // ---------- Contatos (constantes únicas) ----------
+  const WHATSAPP = '5511976548711';
+  const INSTAGRAM = 'https://www.instagram.com/johnnydepssoficial/';
+  const MSG_GERAL = 'Olá Johnny! Vi seu site e quero saber mais sobre os perfumes.';
+
+  // ---------- Categorias (ordem de exibição) ----------
+  const CATEGORIAS = [
+    { id: 'masculino', titulo: 'Masculinos', chip: 'Masculino' },
+    { id: 'feminino', titulo: 'Femininos', chip: 'Feminino' },
+    { id: 'unissex', titulo: 'Unissex', chip: 'Unissex' },
+    { id: 'corpo', titulo: 'Body splash & corpo', chip: 'Corpo' },
+    { id: 'skincare', titulo: 'Skincare', chip: 'Skincare' },
+    { id: 'kits', titulo: 'Kits & presentes', chip: 'Kits' },
+  ];
+  const GENERO = { masculino: 'Masculino', feminino: 'Feminino', unissex: 'Unissex' };
+  const ROMANO = ['I', 'II', 'III'];
+  const CAMADAS = [['topo', 'Topo'], ['coracao', 'Coração'], ['fundo', 'Fundo']];
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const pad = (n) => String(n).padStart(2, '0');
+
+  const waLink = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+  const waProduto = (p) => waLink(`Olá Johnny! Tenho interesse no ${[p.marca, p.nome].filter(Boolean).join(' ')}${p.volume ? ` (${p.volume})` : ''}.`);
+  const alt = (p) => [p.tipo === 'perfume' ? 'Perfume' : 'Produto', p.marca, p.nome].filter(Boolean).join(' ');
+
+  // ---------- Links fixos ----------
+  $$('[data-instagram]').forEach((a) => (a.href = INSTAGRAM));
+  $$('[data-wa-geral]').forEach((a) => (a.href = waLink(MSG_GERAL)));
+  const year = $('[data-year]'); if (year) year.textContent = new Date().getFullYear();
+
+  const fab = $('.wa-fab');
+  setTimeout(() => fab && fab.classList.add('tip-off'), 5000);
+
+  // ---------- Estado ----------
+  let produtos = [];
+  let filtro = 'todos';
+  let busca = '';
+
+  const chipsEl = $('[data-chips]');
+  const catEl = $('[data-catalogo]');
+  const countEl = $('[data-count]');
+  const emptyEl = $('[data-empty]');
+  const searchEl = $('[data-search]');
+
+  // ---------- Card ----------
+  function card(p, eager = false) {
+    const img = p.imagens[0];
+    const sub = [p.subtipo, p.volume].filter(Boolean).join(' · ');
+    return `
+      <article class="card">
+        <button class="card__plate" type="button" data-open="${esc(p.id)}" aria-label="Ver detalhes de ${esc(p.marca)} ${esc(p.nome)}">
+          <img src="${esc(img.thumb)}" srcset="${esc(img.thumb)} ${img.tw}w, ${esc(img.src)} ${img.w}w"
+               sizes="(min-width:1024px) 280px, (min-width:600px) 31vw, 46vw"
+               width="${img.tw}" height="${img.th}" alt="${esc(alt(p))}" loading="${eager ? 'eager' : 'lazy'}" decoding="async">
+          <span class="card__tag">${esc(GENERO[p.genero] || p.genero)}</span>
+        </button>
+        <p class="card__brand">${esc(p.marca)}</p>
+        <h3 class="card__name"><button type="button" data-open="${esc(p.id)}">${esc(p.nome)}</button></h3>
+        ${sub ? `<p class="card__meta">${esc(sub)}</p>` : ''}
+        <a class="text-link" href="${waProduto(p)}" target="_blank" rel="noopener" aria-label="Quero esse: ${esc(p.marca)} ${esc(p.nome)} — abrir WhatsApp">Quero esse <span aria-hidden="true">+</span></a>
+      </article>`;
+  }
+
+  // ---------- Filtros ----------
+  // Unissex serve para os dois: aparece também nos filtros Masculino e Feminino
+  const naCategoria = (p, cat) => p.categoria === cat || (p.categoria === 'unissex' && (cat === 'masculino' || cat === 'feminino'));
+  function contar(cat) { return produtos.filter((p) => naCategoria(p, cat)).length; }
+
+  function renderChips() {
+    const cats = CATEGORIAS.filter((c) => contar(c.id) > 0); // Unissex só aparece se existir item
+    chipsEl.innerHTML = [`<button class="chip" type="button" data-filter="todos" aria-pressed="${filtro === 'todos'}">Todos<span class="chip__n">${pad(produtos.length)}</span></button>`]
+      .concat(cats.map((c) => `<button class="chip" type="button" data-filter="${c.id}" aria-pressed="${filtro === c.id}">${c.chip}<span class="chip__n">${pad(contar(c.id))}</span></button>`))
+      .join('');
+  }
+
+  function visiveis() {
+    const q = norm(busca.trim());
+    return produtos.filter((p) =>
+      (filtro === 'todos' || naCategoria(p, filtro)) &&
+      (!q || norm(`${p.marca} ${p.nome} ${p.subtipo || ''} ${p.familia_olfativa || ''}`).includes(q)));
+  }
+
+  function renderCatalogo() {
+    const lista = visiveis();
+    const grupos = CATEGORIAS.map((c, i) => ({ ...c, i, itens: lista.filter((p) => p.categoria === c.id) })).filter((g) => g.itens.length);
+    catEl.innerHTML = grupos.map((g) => `
+      <section class="group" data-cat="${g.id}" aria-labelledby="g-${g.id}">
+        <header class="group__head">
+          <span class="group__num">${pad(g.i + 1)}</span>
+          <h3 class="group__title" id="g-${g.id}">${g.titulo}</h3>
+          <span class="group__n">${g.itens.length} ${g.itens.length === 1 ? 'item' : 'itens'}</span>
+        </header>
+        <div class="grid">${g.itens.map((p) => card(p)).join('')}</div>
+      </section>`).join('');
+    emptyEl.hidden = lista.length > 0;
+    countEl.textContent = lista.length ? `${lista.length} ${lista.length === 1 ? 'produto' : 'produtos'}${busca ? ` para “${busca.trim()}”` : ''}` : '';
+  }
+
+  chipsEl.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-filter]'); if (!b) return;
+    filtro = b.dataset.filter;
+    $$('[data-filter]', chipsEl).forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
+    b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    renderCatalogo();
+    const top = $('#catalogo').getBoundingClientRect().top;
+    if (top < 0 || top > innerHeight * .6) $('#catalogo').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  let t;
+  searchEl.addEventListener('input', () => {
+    clearTimeout(t);
+    t = setTimeout(() => { busca = searchEl.value; renderCatalogo(); }, 120);
+  });
+
+  // ---------- Modal ----------
+  const modal = $('[data-modal]');
+  const panel = $('.modal__panel', modal);
+  const body = $('[data-modal-body]', modal);
+  let ultimoFoco = null;
+
+  function detalhe(p) {
+    const imgs = p.imagens.map((im, i) => `
+      <div class="gallery__slide"><img src="${esc(im.src)}" width="${im.w}" height="${im.h}" alt="${esc(alt(p))}${p.imagens.length > 1 ? ` — foto ${i + 1}` : ''}" ${i ? 'loading="lazy"' : ''}></div>`).join('');
+    const dots = p.imagens.length > 1 ? `<div class="gallery__dots">${p.imagens.map((_, i) => `<button class="gallery__dot" type="button" data-dot="${i}" aria-label="Foto ${i + 1}" aria-current="${i === 0}"></button>`).join('')}</div>` : '';
+    const sub = [p.subtipo, p.volume].filter(Boolean).join(' — ');
+    const notas = p.notas ? `
+      <div><p class="eyebrow">Notas</p>
+        <ol class="notes">${CAMADAS.filter(([k]) => p.notas[k]?.length).map(([k, label], i) => `
+          <li><span class="notes__idx">${ROMANO[i]}</span><span class="notes__layer">${label}</span><span class="notes__list">${p.notas[k].map(esc).join(' · ')}</span></li>`).join('')}
+        </ol></div>` : '';
+    const facts = [];
+    if (p.familia_olfativa) facts.push(`<dt class="eyebrow">Família olfativa</dt><dd>${esc(p.familia_olfativa)}</dd>`);
+    if (p.como_usar) facts.push(`<dt class="eyebrow">Como usar</dt><dd class="small">${esc(p.como_usar)}</dd>`);
+    const ocasiao = p.ocasiao?.length ? `<div><p class="eyebrow">Ocasião</p><div class="tags" style="margin-top:var(--space-2)">${p.ocasiao.map((o) => `<span class="tag">${esc(o)}</span>`).join('')}</div></div>` : '';
+    const comb = (p.combina_com || []).map((id) => produtos.find((x) => x.id === id)).filter(Boolean);
+    const combina = comb.length ? `<div><p class="eyebrow">Combina com</p><div class="combina">${comb.map((c) => `<button class="text-link" type="button" data-open="${esc(c.id)}">${esc(c.marca)} ${esc(c.nome)} <span aria-hidden="true">→</span></button>`).join('')}</div></div>` : '';
+
+    return `
+      <div class="gallery"><div class="gallery__track" data-track>${imgs}</div>${dots}</div>
+      <div class="detail">
+        <div class="detail__meta"><span class="micro">${esc(p.marca)}</span><span class="rule" aria-hidden="true"></span><span class="micro">${esc(GENERO[p.genero] || '')}</span></div>
+        <h2 class="detail__name" id="modal-title">${esc(p.nome)}</h2>
+        ${sub ? `<p class="detail__sub">${esc(sub)}</p>` : ''}
+        <p class="detail__desc">${esc(p.descricao)}</p>
+        ${facts.length ? `<dl class="facts">${facts.join('')}</dl>` : ''}
+        ${notas}${ocasiao}${combina}
+        <a class="bar-cta" href="${waProduto(p)}" target="_blank" rel="noopener" aria-label="Pedir ${esc(p.marca)} ${esc(p.nome)} pelo WhatsApp">
+          <span class="bar-cta__fill" aria-hidden="true"></span><span class="bar-cta__label">Pedir pelo WhatsApp</span><span class="bar-cta__arrow" aria-hidden="true"></span>
+        </a>
+        <p class="detail__note">Produto original. Valor, disponibilidade e entrega combinados no WhatsApp.</p>
+      </div>`;
+  }
+
+  function abrir(id, push = true) {
+    const p = produtos.find((x) => x.id === id); if (!p) return;
+    if (modal.hidden) ultimoFoco = document.activeElement;
+    body.innerHTML = detalhe(p);
+    modal.hidden = false;
+    document.body.classList.add('is-locked');
+    panel.scrollTop = 0;
+    panel.focus();
+    if (push) history.pushState({ produto: id }, '', `#p/${id}`);
+    const track = $('[data-track]', body);
+    if (track) track.addEventListener('scroll', () => {
+      const i = Math.round(track.scrollLeft / track.clientWidth);
+      $$('[data-dot]', body).forEach((d, k) => d.setAttribute('aria-current', String(k === i)));
+    }, { passive: true });
+  }
+
+  function fechar(viaHistorico = false) {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('is-locked');
+    body.innerHTML = '';
+    if (!viaHistorico && history.state?.produto) history.back();
+    if (ultimoFoco && document.contains(ultimoFoco)) ultimoFoco.focus();
+  }
+
+  document.addEventListener('click', (e) => {
+    const open = e.target.closest('[data-open]');
+    if (open) { e.preventDefault(); abrir(open.dataset.open, modal.hidden); return; }
+    if (e.target.closest('[data-close]')) { fechar(); return; }
+    const dot = e.target.closest('[data-dot]');
+    if (dot) { const tr = $('[data-track]', body); tr.scrollTo({ left: tr.clientWidth * Number(dot.dataset.dot), behavior: 'smooth' }); }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (modal.hidden) return;
+    if (e.key === 'Escape') { fechar(); return; }
+    if (e.key === 'Tab') { // prende o foco no modal
+      const f = $$('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])', panel).filter((el) => el.offsetParent !== null);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && (document.activeElement === first || document.activeElement === panel)) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  addEventListener('hashchange', () => {
+    const m = location.hash.match(/^#p\/(.+)$/);
+    if (m && modal.hidden) abrir(decodeURIComponent(m[1]), false);
+  });
+
+  addEventListener('popstate', (e) => {
+    const id = e.state?.produto;
+    if (id) abrir(id, false); else fechar(true);
+  });
+
+  // ---------- Carga ----------
+  fetch('data/produtos.json')
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((data) => {
+      produtos = data.filter((p) => p.disponivel !== false);
+      renderChips();
+      const dest = produtos.filter((p) => p.destaque);
+      if (dest.length) $('[data-destaques]').innerHTML = dest.map((p) => card(p)).join('');
+      else $('[data-destaques-section]').hidden = true;
+      renderCatalogo();
+      const m = location.hash.match(/^#p\/(.+)$/);
+      if (m) { history.replaceState(null, '', location.pathname); abrir(decodeURIComponent(m[1])); }
+    })
+    .catch(() => {
+      catEl.innerHTML = '<p class="small">Não foi possível carregar o catálogo agora. Fale direto comigo no WhatsApp.</p>';
+    });
+})();
