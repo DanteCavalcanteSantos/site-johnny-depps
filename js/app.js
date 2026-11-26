@@ -9,10 +9,10 @@
 
   // ---------- Categorias (ordem de exibição) ----------
   const CATEGORIAS = [
-    { id: 'masculino', titulo: 'Masculinos', chip: 'Masculino' },
-    { id: 'feminino', titulo: 'Femininos', chip: 'Feminino' },
-    { id: 'unissex', titulo: 'Unissex', chip: 'Unissex' },
-    { id: 'corpo', titulo: 'Body splash & corpo', chip: 'Corpo' },
+    { id: 'masculino', titulo: 'Perfumes masculinos', chip: 'Masculino' },
+    { id: 'feminino', titulo: 'Perfumes femininos', chip: 'Feminino' },
+    { id: 'unissex', titulo: 'Perfumes unissex', chip: 'Unissex' },
+    { id: 'corpo', titulo: 'Corpo · body splash e loções', chip: 'Corpo' },
     { id: 'skincare', titulo: 'Skincare', chip: 'Skincare' },
     { id: 'kits', titulo: 'Kits & presentes', chip: 'Kits' },
   ];
@@ -42,12 +42,15 @@
   let produtos = [];
   let filtro = 'todos';
   let busca = '';
+  let pagina = 1;
+  const POR_PAGINA = 24; // divisível por 2, 3 e 4 colunas
 
   const chipsEl = $('[data-chips]');
   const catEl = $('[data-catalogo]');
   const countEl = $('[data-count]');
   const emptyEl = $('[data-empty]');
   const searchEl = $('[data-search]');
+  const pagerEl = $('[data-pager]');
 
   // ---------- Card ----------
   function card(p, eager = false) {
@@ -60,6 +63,7 @@
                sizes="(min-width:1024px) 280px, (min-width:600px) 31vw, 46vw"
                width="${img.tw}" height="${img.th}" alt="${esc(alt(p))}" loading="${eager ? 'eager' : 'lazy'}" decoding="async">
           <span class="card__tag">${esc(GENERO[p.genero] || p.genero)}</span>
+          ${p.imagens.length > 1 ? `<span class="card__fotos">${p.imagens.length} fotos</span>` : ''}
         </button>
         <p class="card__brand">${esc(p.marca)}</p>
         <h3 class="card__name"><button type="button" data-open="${esc(p.id)}">${esc(p.nome)}</button></h3>
@@ -70,12 +74,17 @@
 
   // ---------- Filtros ----------
   // Unissex serve para os dois: aparece também nos filtros Masculino e Feminino
-  const naCategoria = (p, cat) => p.categoria === cat || (p.categoria === 'unissex' && (cat === 'masculino' || cat === 'feminino'));
+  // "Perfumes" junta masculinos, femininos e unissex; corpo, skincare e kits ficam fora
+  const PERFUMES = ['masculino', 'feminino', 'unissex'];
+  const naCategoria = (p, cat) => p.categoria === cat
+    || (cat === 'perfumes' && PERFUMES.includes(p.categoria))
+    || (p.categoria === 'unissex' && (cat === 'masculino' || cat === 'feminino'));
   function contar(cat) { return produtos.filter((p) => naCategoria(p, cat)).length; }
 
   function renderChips() {
     const cats = CATEGORIAS.filter((c) => contar(c.id) > 0); // Unissex só aparece se existir item
-    chipsEl.innerHTML = [`<button class="chip" type="button" data-filter="todos" aria-pressed="${filtro === 'todos'}">Todos<span class="chip__n">${pad(produtos.length)}</span></button>`]
+    chipsEl.innerHTML = [`<button class="chip" type="button" data-filter="todos" aria-pressed="${filtro === 'todos'}">Todos<span class="chip__n">${pad(produtos.length)}</span></button>`,
+      `<button class="chip" type="button" data-filter="perfumes" aria-pressed="${filtro === 'perfumes'}">Perfumes<span class="chip__n">${pad(contar('perfumes'))}</span></button>`]
       .concat(cats.map((c) => `<button class="chip" type="button" data-filter="${c.id}" aria-pressed="${filtro === c.id}">${c.chip}<span class="chip__n">${pad(contar(c.id))}</span></button>`))
       .join('');
   }
@@ -88,24 +97,42 @@
   }
 
   function renderCatalogo() {
-    const lista = visiveis();
-    const grupos = CATEGORIAS.map((c, i) => ({ ...c, i, itens: lista.filter((p) => p.categoria === c.id) })).filter((g) => g.itens.length);
+    // ordem do catálogo: por categoria, depois a ordem do JSON; cada página mostra POR_PAGINA itens
+    const ordenados = CATEGORIAS.flatMap((c) => visiveis().filter((p) => p.categoria === c.id));
+    const paginas = Math.max(1, Math.ceil(ordenados.length / POR_PAGINA));
+    pagina = Math.min(Math.max(1, pagina), paginas);
+    const lista = ordenados.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
+    const grupos = CATEGORIAS.map((c, i) => ({ ...c, i, total: ordenados.filter((p) => p.categoria === c.id).length, itens: lista.filter((p) => p.categoria === c.id) })).filter((g) => g.itens.length);
     catEl.innerHTML = grupos.map((g) => `
       <section class="group" data-cat="${g.id}" aria-labelledby="g-${g.id}">
         <header class="group__head">
           <span class="group__num">${pad(g.i + 1)}</span>
           <h3 class="group__title" id="g-${g.id}">${g.titulo}</h3>
-          <span class="group__n">${g.itens.length} ${g.itens.length === 1 ? 'item' : 'itens'}</span>
+          <span class="group__n">${g.total} ${g.total === 1 ? 'item' : 'itens'}</span>
         </header>
         <div class="grid">${g.itens.map((p) => card(p)).join('')}</div>
       </section>`).join('');
-    emptyEl.hidden = lista.length > 0;
-    countEl.textContent = lista.length ? `${lista.length} ${lista.length === 1 ? 'produto' : 'produtos'}${busca ? ` para “${busca.trim()}”` : ''}` : '';
+    emptyEl.hidden = ordenados.length > 0;
+    countEl.textContent = ordenados.length ? `${ordenados.length} ${ordenados.length === 1 ? 'produto' : 'produtos'}${busca ? ` para “${busca.trim()}”` : ''}${paginas > 1 ? ` · página ${pagina} de ${paginas}` : ''}` : '';
+    const btn = (n, txt, attrs) => `<button class="pager__btn" type="button" data-page="${n}" ${attrs}>${txt}</button>`;
+    pagerEl.innerHTML = paginas > 1 ? [
+      pagina > 1 ? btn(pagina - 1, '← Anterior', 'aria-label="Página anterior"') : '',
+      ...Array.from({ length: paginas }, (_, i) => btn(i + 1, pad(i + 1), `aria-label="Página ${i + 1}"${i + 1 === pagina ? ' aria-current="page"' : ''}`)),
+      pagina < paginas ? btn(pagina + 1, 'Próxima →', 'aria-label="Próxima página"') : '',
+    ].join('') : '';
   }
+
+  pagerEl.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-page]'); if (!b) return;
+    pagina = Number(b.dataset.page);
+    renderCatalogo();
+    $('#catalogo').scrollIntoView({ behavior: 'smooth' });
+  });
 
   chipsEl.addEventListener('click', (e) => {
     const b = e.target.closest('[data-filter]'); if (!b) return;
     filtro = b.dataset.filter;
+    pagina = 1;
     $$('[data-filter]', chipsEl).forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
     b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
     renderCatalogo();
@@ -116,7 +143,7 @@
   let t;
   searchEl.addEventListener('input', () => {
     clearTimeout(t);
-    t = setTimeout(() => { busca = searchEl.value; renderCatalogo(); }, 120);
+    t = setTimeout(() => { busca = searchEl.value; pagina = 1; renderCatalogo(); }, 120);
   });
 
   // ---------- Modal ----------

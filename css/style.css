@@ -164,6 +164,19 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .card__meta { font-size: var(--fs-small); color: var(--color-text-2); line-height: 1.4; }
 .card .text-link { margin-top: auto; }
 
+/* ---------- Paginação do catálogo ---------- */
+.pager { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); padding-top: var(--space-6); }
+.pager:empty { display: none; }
+.pager__btn {
+  min-width: var(--tap); min-height: var(--tap); padding: 0 var(--space-3);
+  border: 1px solid var(--border-control); border-radius: var(--radius-pill);
+  font-family: var(--font-title); font-size: var(--fs-label); letter-spacing: .12em; text-transform: uppercase; color: var(--color-text-2);
+  transition: color var(--dur-fast), border-color var(--dur-fast), background var(--dur-fast);
+}
+.pager__btn:hover { color: var(--color-text); border-color: var(--border-link); }
+.pager__btn[aria-current="page"] { color: var(--color-ink-on-gold); background: var(--color-gold); border-color: var(--color-gold); }
+.card__fotos { position: absolute; z-index: 2; right: var(--space-2); bottom: var(--space-2); font-size: var(--fs-micro); letter-spacing: var(--track-micro); text-transform: uppercase; color: var(--color-text); background: var(--overlay-scrim); padding: 2px var(--space-2); }
+
 /* ---------- Vazio ---------- */
 .empty { display: grid; gap: var(--space-3); justify-items: start; padding: var(--space-5) 0; }
 
