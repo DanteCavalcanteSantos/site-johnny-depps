@@ -1710,14 +1710,31 @@
   },
   {
     "id": "serpente-dourada",
-    "nome": "Serpente Dourada",
-    "marca": "",
+    "nome": "Mussaman",
+    "marca": "Lattafa",
     "tipo": "perfume",
     "subtipo": "Eau de Parfum",
     "genero": "unissex",
-    "descricao": "Frasco com tampa dourada envolvida por uma serpente e estojo prateado com textura de pele de cobra. Confirmar marca e notas com o vendedor.",
+    "descricao": "Frasco dourado com a tampa envolvida por uma serpente e estojo prateado em textura de pele de cobra. Abre com bergamota e laranja, num frescor cítrico luminoso, passa por especiarias que dão calor e personalidade, com ylang e coco trazendo cremosidade floral, e assenta em ambroxan, sândalo e benjoim — fundo quente e resinoso.",
+    "familia_olfativa": "Floral âmbar amadeirado",
+    "notas": {
+      "topo": [
+        "bergamota",
+        "laranja"
+      ],
+      "coracao": [
+        "especiarias",
+        "ylang-ylang",
+        "coco"
+      ],
+      "fundo": [
+        "ambroxan",
+        "sândalo",
+        "benjoim"
+      ]
+    },
     "destaque": false,
-    "revisar": true,
+    "revisar": false,
     "categoria": "unissex",
     "imagens": [
       {

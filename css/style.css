@@ -145,7 +145,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .group[data-cat="unissex"] { --edge: var(--color-veil); }
 
 /* ---------- Grid + card (folio plate) ---------- */
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-3); }
+/* Celular: 1 coluna empilhada — card maior, foto do perfume legível */
+.grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5) var(--space-3); }
 .card { position: relative; display: flex; flex-direction: column; gap: var(--space-2); }
 .card__plate {
   position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; overflow: hidden;
@@ -270,6 +271,57 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .detail__note { font-size: var(--fs-small); color: var(--color-muted); }
 
 /* ---------- Movimento reduzido ---------- */
+/* ---------- Hero com o logotipo da marca ---------- */
+/* O .hero__film padrão recorta a foto em 4/5 com object-fit: cover. Um logotipo
+   não pode ser recortado, então aqui vira contain. O mix-blend-mode: lighten
+   dissolve o fundo preto do arquivo contra o fundo da página, como no Sobre. */
+.hero__film--marca img { aspect-ratio: auto; height: auto; object-fit: contain; mix-blend-mode: lighten; padding: var(--space-4) var(--space-4) var(--space-6); }
+.hero__film--marca::after { display: none; }
+
+/* ---------- Botão "Ver mais" (celular) ---------- */
+.pager__mais {
+  display: flex; align-items: center; justify-content: center; gap: var(--space-3);
+  width: 100%; min-height: var(--tap); padding: var(--space-3);
+  border: 1px solid var(--border-gold); background: transparent;
+  font-family: var(--font-title); font-size: var(--fs-label); letter-spacing: var(--track-action); text-transform: uppercase; color: var(--color-text);
+  cursor: pointer; transition: color var(--dur-fast), background var(--dur-fast), border-color var(--dur-fast);
+}
+.pager__mais:hover { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-ink-on-gold); }
+.pager__restam { font-family: var(--font-body); font-size: var(--fs-micro); letter-spacing: var(--track-micro); color: var(--color-muted); }
+.pager__mais:hover .pager__restam { color: var(--color-ink-on-gold); }
+
+/* ---------- Banner de destaques (só desktop) ---------- */
+.banner { display: none; }
+.banner__head { padding-bottom: var(--space-4); }
+.banner__viewport {
+  overflow: hidden;
+  /* apaga as bordas para os cards entrarem e saírem sem corte seco */
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+}
+.banner__track {
+  display: flex; width: max-content;
+  animation: banner-roll calc(var(--banner-n, 7) * 5s) linear infinite;
+}
+/* pausa ao passar o mouse e ao focar pelo teclado, senão o card foge do usuário */
+.banner__viewport:hover .banner__track,
+.banner__track:focus-within { animation-play-state: paused; }
+.banner__item {
+  flex: none; width: 200px; margin-right: var(--space-4);
+  display: flex; flex-direction: column; gap: var(--space-2);
+  text-align: left; background: none; border: 0; padding: 0; cursor: pointer;
+}
+.banner__plate { display: block; width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: var(--color-plate); box-shadow: var(--shadow-paper); }
+.banner__plate img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur-mid) var(--ease-expo); }
+.banner__item:hover .banner__plate img { transform: scale(1.05); }
+.banner__info { display: flex; flex-direction: column; gap: var(--space-1); }
+.banner__brand { font-size: var(--fs-micro); letter-spacing: var(--track-micro); text-transform: uppercase; color: var(--color-muted); }
+.banner__name { font-family: var(--font-title); font-size: var(--fs-h3); letter-spacing: var(--track-title); color: var(--color-text); }
+.banner__item:hover .banner__name { color: var(--color-gold); }
+/* -50% = exatamente uma cópia da lista, por isso cada item usa margin-right
+   em vez de gap: assim a emenda entre a 1ª e a 2ª cópia é invisível */
+@keyframes banner-roll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; }
   html { scroll-behavior: auto; }
@@ -294,6 +346,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
    ===================================================================== */
 @media (min-width: 1024px) {
   .chips { overflow: visible; flex-wrap: wrap; }
+  /* :not([hidden]) para o JS continuar mandando: ele esconde o banner se não
+     houver destaques. Sem isso, este display venceria o atributo hidden. */
+  .banner:not([hidden]) { display: block; max-width: calc(var(--container) + 2 * var(--gutter)); margin: 0 auto; padding: var(--space-7) var(--gutter) var(--space-5); }
+  /* no desktop o banner já mostra os destaques — a seção em rail viraria repetição */
+  .destaques { display: none; }
   .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .rail .card { flex-basis: calc(25% - var(--space-3)); }
   .hero { min-height: 100vh; grid-template-columns: 1.3fr 1fr; padding-bottom: var(--space-8); max-width: calc(var(--container) + 2 * var(--gutter)); margin: 0 auto; }
@@ -308,3 +365,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .modal__panel { inset: 6vh 0; }
 }
 @keyframes cue { from { transform: translateY(-100%); } to { transform: translateY(450%); } }
+
+/* =====================================================================
+   Movimento reduzido — precisa vir depois da regra global acima
+   ===================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  /* a regra global zera a duração de toda animação; num carrossel infinito
+     isso vira piscada. Aqui o trilho para de vez e passa a rolar na mão. */
+  .banner__track { animation: none !important; transform: none !important; }
+  .banner__viewport { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+}
