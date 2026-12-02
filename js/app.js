@@ -44,6 +44,9 @@
   let busca = '';
   let pagina = 1;
   const POR_PAGINA = 24; // divisível por 2, 3 e 4 colunas
+  // Abaixo de 1024px o catálogo é 1 coluna empilhada e usa "Ver mais" no lugar
+  // do paginador numerado. Mesmo ponto de corte do CSS (--bp-desktop).
+  const mqCompacto = matchMedia('(max-width: 1023.98px)');
 
   const chipsEl = $('[data-chips]');
   const catEl = $('[data-catalogo]');
@@ -72,19 +75,59 @@
       </article>`;
   }
 
+  // ---------- Banner de destaques (desktop) ----------
+  const bannerSecEl = $('[data-banner-section]');
+  const bannerEl = $('[data-banner]');
+
+  function bannerItem(p, copia = false) {
+    const img = p.imagens[0];
+    // A segunda cópia existe só para o loop visual não ter emenda: ela é escondida
+    // do leitor de tela e tirada da navegação por teclado para não repetir tudo
+    const oculto = copia ? ' aria-hidden="true" tabindex="-1"' : '';
+    return `
+      <button class="banner__item" type="button" data-open="${esc(p.id)}"${oculto} aria-label="Ver detalhes de ${esc(p.marca)} ${esc(p.nome)}">
+        <span class="banner__plate">
+          <img src="${esc(img.thumb)}" width="${img.tw}" height="${img.th}" alt="" loading="lazy" decoding="async">
+        </span>
+        <span class="banner__info">
+          <span class="banner__brand">${esc(p.marca)}</span>
+          <span class="banner__name">${esc(p.nome)}</span>
+        </span>
+      </button>`;
+  }
+
+  function renderBanner(dest) {
+    if (!bannerSecEl || !bannerEl) return;
+    if (!dest.length || mqCompacto.matches) { bannerSecEl.hidden = true; bannerEl.innerHTML = ''; return; }
+    // O trilho roda em loop: a lista é duplicada e a animação desloca exatamente
+    // -50%, então quando a 1ª cópia sai da tela a 2ª já está na posição idêntica
+    bannerEl.innerHTML = dest.map((p) => bannerItem(p)).join('') + dest.map((p) => bannerItem(p, true)).join('');
+    bannerEl.style.setProperty('--banner-n', dest.length);
+    bannerSecEl.hidden = false;
+  }
+
   // ---------- Filtros ----------
   // Unissex serve para os dois: aparece também nos filtros Masculino e Feminino
   // "Perfumes" junta masculinos, femininos e unissex; corpo, skincare e kits ficam fora
+  // "Brand Collection" é filtro por marca, não por categoria: reúne os 24 itens
+  // independente de serem femininos ou unissex
+  const MARCA_BC = 'Brand Collection';
   const PERFUMES = ['masculino', 'feminino', 'unissex'];
-  const naCategoria = (p, cat) => p.categoria === cat
+  const naCategoria = (p, cat) => (cat === 'brand-collection' ? p.marca === MARCA_BC
+    : p.categoria === cat
     || (cat === 'perfumes' && PERFUMES.includes(p.categoria))
-    || (p.categoria === 'unissex' && (cat === 'masculino' || cat === 'feminino'));
+    || (p.categoria === 'unissex' && (cat === 'masculino' || cat === 'feminino')));
   function contar(cat) { return produtos.filter((p) => naCategoria(p, cat)).length; }
 
   function renderChips() {
     const cats = CATEGORIAS.filter((c) => contar(c.id) > 0); // Unissex só aparece se existir item
+    const nBC = contar('brand-collection');
     chipsEl.innerHTML = [`<button class="chip" type="button" data-filter="todos" aria-pressed="${filtro === 'todos'}">Todos<span class="chip__n">${pad(produtos.length)}</span></button>`,
-      `<button class="chip" type="button" data-filter="perfumes" aria-pressed="${filtro === 'perfumes'}">Perfumes<span class="chip__n">${pad(contar('perfumes'))}</span></button>`]
+      `<button class="chip" type="button" data-filter="perfumes" aria-pressed="${filtro === 'perfumes'}">Perfumes<span class="chip__n">${pad(contar('perfumes'))}</span></button>`,
+      // logo após "Perfumes": no celular os chips rolam de lado, então este precisa
+      // nascer perto do início para ser alcançável sem arrastar
+      nBC ? `<button class="chip" type="button" data-filter="brand-collection" aria-pressed="${filtro === 'brand-collection'}">Brand Collection<span class="chip__n">${pad(nBC)}</span></button>` : '']
+      .filter(Boolean)
       .concat(cats.map((c) => `<button class="chip" type="button" data-filter="${c.id}" aria-pressed="${filtro === c.id}">${c.chip}<span class="chip__n">${pad(contar(c.id))}</span></button>`))
       .join('');
   }
@@ -101,7 +144,13 @@
     const ordenados = CATEGORIAS.flatMap((c) => visiveis().filter((p) => p.categoria === c.id));
     const paginas = Math.max(1, Math.ceil(ordenados.length / POR_PAGINA));
     pagina = Math.min(Math.max(1, pagina), paginas);
-    const lista = ordenados.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
+    // No celular a lista é empilhada em 1 coluna: paginar por números faria o usuário
+    // rolar até o fim para descobrir que existe página 2 (era onde o Asad Zanzibar sumia).
+    // Então acumulamos as páginas e trocamos o paginador por um botão "Ver mais".
+    const acumula = mqCompacto.matches;
+    const lista = acumula
+      ? ordenados.slice(0, pagina * POR_PAGINA)
+      : ordenados.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
     const grupos = CATEGORIAS.map((c, i) => ({ ...c, i, total: ordenados.filter((p) => p.categoria === c.id).length, itens: lista.filter((p) => p.categoria === c.id) })).filter((g) => g.itens.length);
     catEl.innerHTML = grupos.map((g) => `
       <section class="group" data-cat="${g.id}" aria-labelledby="g-${g.id}">
@@ -113,21 +162,39 @@
         <div class="grid">${g.itens.map((p) => card(p)).join('')}</div>
       </section>`).join('');
     emptyEl.hidden = ordenados.length > 0;
-    countEl.textContent = ordenados.length ? `${ordenados.length} ${ordenados.length === 1 ? 'produto' : 'produtos'}${busca ? ` para “${busca.trim()}”` : ''}${paginas > 1 ? ` · página ${pagina} de ${paginas}` : ''}` : '';
+    const mostrando = acumula ? `${lista.length} de ${ordenados.length}` : `${ordenados.length}`;
+    countEl.textContent = ordenados.length
+      ? (acumula
+        ? `${mostrando} ${ordenados.length === 1 ? 'produto' : 'produtos'}${busca ? ` para “${busca.trim()}”` : ''}`
+        : `${ordenados.length} ${ordenados.length === 1 ? 'produto' : 'produtos'}${busca ? ` para “${busca.trim()}”` : ''}${paginas > 1 ? ` · página ${pagina} de ${paginas}` : ''}`)
+      : '';
     const btn = (n, txt, attrs) => `<button class="pager__btn" type="button" data-page="${n}" ${attrs}>${txt}</button>`;
-    pagerEl.innerHTML = paginas > 1 ? [
-      pagina > 1 ? btn(pagina - 1, '← Anterior', 'aria-label="Página anterior"') : '',
-      ...Array.from({ length: paginas }, (_, i) => btn(i + 1, pad(i + 1), `aria-label="Página ${i + 1}"${i + 1 === pagina ? ' aria-current="page"' : ''}`)),
-      pagina < paginas ? btn(pagina + 1, 'Próxima →', 'aria-label="Próxima página"') : '',
-    ].join('') : '';
+    if (acumula) {
+      const restam = ordenados.length - lista.length;
+      pagerEl.innerHTML = restam > 0
+        ? `<button class="pager__mais" type="button" data-page="${pagina + 1}" aria-label="Ver mais ${Math.min(restam, POR_PAGINA)} produtos">Ver mais produtos<span class="pager__restam">+${restam}</span></button>`
+        : '';
+    } else {
+      pagerEl.innerHTML = paginas > 1 ? [
+        pagina > 1 ? btn(pagina - 1, '← Anterior', 'aria-label="Página anterior"') : '',
+        ...Array.from({ length: paginas }, (_, i) => btn(i + 1, pad(i + 1), `aria-label="Página ${i + 1}"${i + 1 === pagina ? ' aria-current="page"' : ''}`)),
+        pagina < paginas ? btn(pagina + 1, 'Próxima →', 'aria-label="Próxima página"') : '',
+      ].join('') : '';
+    }
   }
 
   pagerEl.addEventListener('click', (e) => {
     const b = e.target.closest('[data-page]'); if (!b) return;
+    const mais = b.classList.contains('pager__mais');
     pagina = Number(b.dataset.page);
     renderCatalogo();
-    $('#catalogo').scrollIntoView({ behavior: 'smooth' });
+    // "Ver mais" acrescenta itens abaixo: jogar o usuário de volta ao topo do
+    // catálogo faria ele perder o ponto onde estava. Só o paginador numerado rola.
+    if (!mais) $('#catalogo').scrollIntoView({ behavior: 'smooth' });
   });
+
+  // Girar o celular ou redimensionar a janela troca entre "Ver mais" e paginador
+  mqCompacto.addEventListener('change', () => { if (produtos.length) renderCatalogo(); });
 
   chipsEl.addEventListener('click', (e) => {
     const b = e.target.closest('[data-filter]'); if (!b) return;
@@ -249,6 +316,9 @@
       const dest = produtos.filter((p) => p.destaque);
       if (dest.length) $('[data-destaques]').innerHTML = dest.map((p) => card(p)).join('');
       else $('[data-destaques-section]').hidden = true;
+      renderBanner(dest);
+      // trocar entre celular e desktop monta/desmonta o banner
+      mqCompacto.addEventListener('change', () => renderBanner(dest));
       renderCatalogo();
       const m = location.hash.match(/^#p\/(.+)$/);
       if (m) { history.replaceState(null, '', location.pathname); abrir(decodeURIComponent(m[1])); }

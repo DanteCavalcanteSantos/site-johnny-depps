@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/hero.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/logo.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -52,16 +52,27 @@
           <span class="bar-cta__arrow" aria-hidden="true"></span>
         </a>
       </div>
-      <figure class="hero__film">
-        <img src="assets/hero.webp" width="900" height="1200" alt="Perfume Lattafa Fakhar Gold com sua caixa dourada" fetchpriority="high">
+      <figure class="hero__film hero__film--marca">
+        <img src="assets/logo.webp" width="575" height="550" alt="Logo Depss Consultoria — produtos cosméticos, perfumaria e peptídios" fetchpriority="high">
         <span class="bracket bracket--tl" aria-hidden="true"></span><span class="bracket bracket--tr" aria-hidden="true"></span>
         <span class="bracket bracket--bl" aria-hidden="true"></span><span class="bracket bracket--br" aria-hidden="true"></span>
-        <figcaption class="micro">Johnny · Film Nº 01</figcaption>
+        <figcaption class="micro">Depss Consultoria · Perfumaria</figcaption>
       </figure>
       <div class="scroll-cue" aria-hidden="true"><span class="micro">Catálogo</span><span class="scroll-cue__track"><span class="scroll-cue__dot"></span></span></div>
     </section>
 
-    <!-- 3. Filtros -->
+    <!-- 3. Banner de destaques (só no desktop) -->
+    <section class="banner" aria-labelledby="banner-title" data-banner-section hidden>
+      <div class="section__head banner__head">
+        <p class="eyebrow">Em destaque</p>
+        <h2 class="section__title" id="banner-title">Os mais pedidos</h2>
+      </div>
+      <div class="banner__viewport">
+        <div class="banner__track" data-banner></div>
+      </div>
+    </section>
+
+    <!-- 4. Filtros -->
     <div class="filters" id="filtros">
       <div class="filters__inner">
         <div class="chips" role="group" aria-label="Filtrar por categoria" data-chips></div>
@@ -73,7 +84,7 @@
       </div>
     </div>
 
-    <!-- 4. Destaques -->
+    <!-- 5. Destaques (rail — celular e tablet) -->
     <section class="section destaques" aria-labelledby="destaques-title" data-destaques-section>
       <div class="section__head">
         <p class="eyebrow">01 / Destaques</p>
@@ -82,7 +93,7 @@
       <div class="rail" data-destaques></div>
     </section>
 
-    <!-- 5. Catálogo por categoria -->
+    <!-- 6. Catálogo por categoria -->
     <section class="section catalogo" id="catalogo" aria-labelledby="catalogo-title">
       <div class="section__head">
         <p class="eyebrow">02 / Catálogo</p>
@@ -152,7 +163,7 @@
     <span class="wa-fab__tip" aria-hidden="true">Fale comigo</span>
   </a>
 
-  <!-- 6. Modal de detalhe -->
+  <!-- 10. Modal de detalhe -->
   <div class="modal" data-modal hidden>
     <div class="modal__scrim" data-close></div>
     <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
