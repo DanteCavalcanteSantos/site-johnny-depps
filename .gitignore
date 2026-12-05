@@ -4,3 +4,7 @@
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Documentos internos: o repo é público e o Pages serve todo arquivo
+CLAUDE.md
+docs/lgpd/
