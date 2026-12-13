@@ -4,7 +4,7 @@
 
   // ---------- Contatos (constantes únicas) ----------
   const WHATSAPP = '5511976548711';
-  const INSTAGRAM = 'https://www.instagram.com/johnnydepssoficial/';
+  const INSTAGRAM = 'https://www.instagram.com/depssconsulting/';
   const MSG_GERAL = 'Olá Johnny! Vi seu site e quero saber mais sobre os perfumes.';
 
   // ---------- Categorias (ordem de exibição) ----------
